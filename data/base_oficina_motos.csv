@@ -1,0 +1,241 @@
+﻿atendimento_id;data_atendimento;cliente_id;cliente_nome;moto_marca;moto_modelo;moto_ano;moto_placa;servico;pecas_utilizadas;custo_pecas_R$;custo_mao_obra_R$;custo_total_R$;valor_cobrado_R$;lucro_bruto_R$;forma_pagamento;mecanico;status_atendimento
+ATD0059;02/01/2024;CLI007;Isabela Santos;Yamaha;Lander 250;2020;SIM9998;Sistema elétrico;Fusível | Conector elétrico | Lâmpada;77,11;40,52;117,63;216;98,37;Cartão de crédito;Rafael Souza;Concluído
+ATD0107;06/01/2024;CLI025;João Oliveira;Yamaha;Lander 250;2024;SIM4893;Troca de bateria;Bateria 6Ah;91,75;42,75;134,5;144;9,5;Cartão de débito;Marcos Silva;Concluído
+ATD0044;13/01/2024;CLI020;Gustavo Correia;Honda;Bros 160;2017;SIM9817;Suspensão;Retentor | Óleo de suspensão;87,28;76,11;163,39;242;78,61;Dinheiro;André Costa;Concluído
+ATD0110;17/01/2024;CLI012;Samuel Moreira;Honda;Biz 125;2024;SIM6546;Troca de pneu;Pneu traseiro | Câmara de ar;38,61;30,52;69,13;108;38,87;Cartão de crédito;André Costa;Concluído
+ATD0092;22/01/2024;CLI014;Talita Castro;Yamaha;NMAX 160;2016;SIM7560;Embreagem;Discos de embreagem | Junta da tampa;92,68;53,31;145,99;200;54,01;Transferência;Marcos Silva;Concluído
+ATD0150;24/01/2024;CLI015;Lucas Barbosa;Yamaha;Lander 250;2021;SIM3541;Embreagem;Discos de embreagem;98,37;56,37;154,74;220;65,26;Cartão de débito;Pedro Henrique;Concluído
+ATD0002;28/01/2024;CLI011;Isabela Santos;Yamaha;Factor 150;2015;SIM3547;Alinhamento;Pesos de balanceamento;23,42;29,15;52,57;120;67,43;Cartão de crédito;Rafael Souza;Concluído
+ATD0067;30/01/2024;CLI006;Carla Mendes;Honda;CB 300F;2018;SIM7267;Troca de óleo;Óleo 10W30 1L | Arruela do bujão;29,55;16,74;46,29;72;25,71;Transferência;Pedro Henrique;Concluído
+ATD0205;31/01/2024;CLI015;Rafaela Dias;Suzuki;Burgman 125;2025;SIM6900;Revisão geral;Filtro de ar;97,35;51,96;149,31;275;125,69;Pix;André Costa;Concluído
+ATD0187;01/02/2024;CLI019;Enzo Cardoso;Yamaha;Lander 250;2019;SIM9115;Freios;Fluido de freio;51,57;30,59;82,16;140;57,84;Transferência;Leandro Alves;Concluído
+ATD0006;02/02/2024;CLI013;Juliana Pires;Suzuki;Burgman 125;2020;SIM8517;Freios;Fluido de freio;56,28;32,27;88,55;154;65,45;Cartão de crédito;Rafael Souza;Concluído
+ATD0152;19/02/2024;CLI010;Heitor Ribeiro;Yamaha;Fazer 250;2015;SIM6224;Revisão geral;Vela de ignição;82,99;47,88;130,87;225;94,13;Transferência;Leandro Alves;Concluído
+ATD0070;20/02/2024;CLI021;Gabriela Martins;Yamaha;Fazer 250;2024;SIM5106;Troca de bateria;Bateria 6Ah;133,08;53,93;187,01;176;-11,01;Cartão de crédito;Marcos Silva;Concluído
+ATD0051;22/02/2024;CLI005;Gustavo Correia;Honda;Bros 160;2016;SIM5978;Revisão geral;Vela de ignição | Óleo 10W30 1L | Filtro de ar;92,4;52,02;144,42;275;130,58;Pix;Pedro Henrique;Concluído
+ATD0015;25/02/2024;CLI018;Olivia Gomes;Honda;Biz 125;2018;SIM3296;Sistema elétrico;Lâmpada;50,79;45,68;96,47;162;65,53;Dinheiro;Pedro Henrique;Concluído
+ATD0200;25/02/2024;CLI012;Kaique Andrade;Honda;Bros 160;2025;SIM6185;Freios;Pastilha de freio;54,92;27,41;82,33;140;57,67;Cartão de crédito;André Costa;Concluído
+ATD0147;26/02/2024;CLI009;Helena Batista;Yamaha;Lander 250;2022;SIM1049;Troca de pneu;Pneu traseiro | Câmara de ar;52,63;37,29;89,92;144;54,08;Cartão de crédito;Leandro Alves;Concluído
+ATD0115;28/02/2024;CLI002;Eduarda Costa;Honda;CB 300F;2015;SIM2101;Troca de óleo;Arruela do bujão;36,92;25,71;62,63;88;25,37;Cartão de crédito;Rafael Souza;Concluído
+ATD0018;29/02/2024;CLI002;Rafaela Dias;Honda;CG 160 Fan;2024;SIM2312;Alinhamento;Pesos de balanceamento;20,84;26,87;47,71;120;72,29;Cartão de crédito;Marcos Silva;Concluído
+ATD0236;03/03/2024;CLI010;Carla Mendes;Honda;Bros 160;2024;SIM7468;Suspensão;Óleo de suspensão;105,36;67,31;172,67;264;91,33;Pix;Leandro Alves;Concluído
+ATD0041;11/03/2024;CLI005;Paulo Azevedo;Yamaha;Fazer 250;2015;SIM2874;Freios;Pastilha de freio;53,28;39,43;92,71;126;33,29;Transferência;Pedro Henrique;Concluído
+ATD0004;12/03/2024;CLI021;Helena Batista;Yamaha;Fazer 250;2016;SIM6977;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;37,87;25,43;63,3;80;16,7;Cartão de crédito;Rafael Souza;Concluído
+ATD0055;14/03/2024;CLI023;João Oliveira;Yamaha;Factor 150;2022;SIM7594;Troca de óleo;Arruela do bujão;36;23,63;59,63;80;20,37;Cartão de débito;Leandro Alves;Concluído
+ATD0118;16/03/2024;CLI029;João Oliveira;Yamaha;NMAX 160;2025;SIM3580;Troca de pneu;Pneu traseiro | Câmara de ar;56,88;38,74;95,62;132;36,38;Cartão de crédito;Rafael Souza;Concluído
+ATD0217;17/03/2024;CLI015;Bruno Lima;Honda;CB 300F;2016;SIM3752;Troca de óleo;Óleo 10W30 1L | Arruela do bujão;28,64;19,47;48,11;72;23,89;Transferência;André Costa;Concluído
+ATD0096;19/03/2024;CLI030;Gustavo Correia;Honda;Bros 160;2024;SIM4084;Sistema elétrico;Conector elétrico | Lâmpada | Fusível;60,52;40,66;101,18;162;60,82;Cartão de débito;Leandro Alves;Concluído
+ATD0036;20/03/2024;CLI008;Mariana Nunes;Yamaha;Lander 250;2016;SIM3503;Freios;Pastilha de freio;51,23;31,47;82,7;140;57,3;Cartão de crédito;Marcos Silva;Concluído
+ATD0137;21/03/2024;CLI004;Vinicius Melo;Yamaha;Fazer 250;2018;SIM4920;Troca de pneu;Câmara de ar | Pneu traseiro;51,82;37,57;89,39;132;42,61;Cartão de crédito;Marcos Silva;Concluído
+ATD0114;22/03/2024;CLI002;Enzo Cardoso;Honda;Pop 110i;2017;SIM6776;Revisão geral;Filtro de ar | Vela de ignição | Óleo 10W30 1L;89,49;66,09;155,58;250;94,42;Transferência;André Costa;Concluído
+ATD0106;24/03/2024;CLI010;Kaique Andrade;Yamaha;NMAX 160;2017;SIM8740;Troca de pneu;Pneu traseiro;38,3;20,94;59,24;108;48,76;Cartão de crédito;André Costa;Concluído
+ATD0100;27/03/2024;CLI017;Lucas Barbosa;Honda;CB 300F;2025;SIM1298;Revisão geral;Vela de ignição | Óleo 10W30 1L | Filtro de ar;109;62,15;171,15;275;103,85;Cartão de débito;Rafael Souza;Concluído
+ATD0212;27/03/2024;CLI022;Eduarda Costa;Honda;Biz 125;2024;SIM4879;Alinhamento;Pesos de balanceamento;21,36;35,38;56,74;120;63,26;Cartão de débito;Rafael Souza;Concluído
+ATD0180;28/03/2024;CLI004;Olivia Gomes;Yamaha;Fazer 250;2023;SIM8412;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;33,41;18,24;51,65;80;28,35;Cartão de débito;Marcos Silva;Concluído
+ATD0232;13/04/2024;CLI004;Bruno Lima;Yamaha;Lander 250;2019;SIM7437;Revisão geral;Filtro de ar | Vela de ignição | Óleo 10W30 1L;92,41;64,39;156,8;250;93,2;Transferência;Leandro Alves;Concluído
+ATD0081;20/04/2024;CLI009;Vinicius Melo;Suzuki;Burgman 125;2017;SIM9984;Troca de corrente;Kit relação;67,15;31,57;98,72;165;66,28;Cartão de débito;André Costa;Cancelado
+ATD0151;25/04/2024;CLI004;Vinicius Melo;Honda;CG 160 Fan;2018;SIM1550;Troca de óleo;Óleo 10W30 1L;39,83;27,37;67,2;88;20,8;Dinheiro;Leandro Alves;Concluído
+ATD0117;26/04/2024;CLI007;Vinicius Melo;Yamaha;Lander 250;2016;SIM5678;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;34,99;18,73;53,72;80;26,28;Dinheiro;Pedro Henrique;Concluído
+ATD0188;26/04/2024;CLI024;Helena Batista;Honda;CG 160 Fan;2022;SIM5055;Revisão geral;Óleo 10W30 1L | Filtro de ar | Vela de ignição;125,06;69,41;194,47;300;105,53;Cartão de débito;Marcos Silva;Concluído
+ATD0181;27/04/2024;CLI011;Samuel Moreira;Honda;CB 300F;2018;SIM7985;Troca de óleo;Óleo 10W30 1L;36,55;21,98;58,53;80;21,47;Dinheiro;Pedro Henrique;Concluído
+ATD0234;28/04/2024;CLI012;Juliana Pires;Yamaha;Factor 150;2016;SIM7249;Revisão geral;Vela de ignição | Filtro de ar | Óleo 10W30 1L;103,59;83,95;187,54;275;87,46;Cartão de débito;Pedro Henrique;Concluído
+ATD0119;04/05/2024;CLI020;Juliana Pires;Yamaha;NMAX 160;2023;SIM2412;Embreagem;Junta da tampa | Discos de embreagem;78,29;49,83;128,12;200;71,88;Pix;Rafael Souza;Concluído
+ATD0077;05/05/2024;CLI008;Eduarda Costa;Suzuki;Burgman 125;2015;SIM4362;Embreagem;Junta da tampa;82,05;46,13;128,18;220;91,82;Pix;Leandro Alves;Concluído
+ATD0030;07/05/2024;CLI014;Caio Teixeira;Yamaha;NMAX 160;2021;SIM7211;Freios;Pastilha de freio | Fluido de freio;55,12;38,27;93,39;140;46,61;Cartão de crédito;Leandro Alves;Concluído
+ATD0191;09/05/2024;CLI019;Amanda Freitas;Yamaha;Fazer 250;2025;SIM5402;Sistema elétrico;Fusível | Lâmpada;60,12;50,33;110,45;180;69,55;Dinheiro;André Costa;Concluído
+ATD0014;15/05/2024;CLI004;Caio Teixeira;Honda;Bros 160;2021;SIM8062;Freios;Pastilha de freio;67,51;35,96;103,47;168;64,53;Cartão de débito;André Costa;Concluído
+ATD0141;17/05/2024;CLI001;Enzo Cardoso;Yamaha;NMAX 160;2017;SIM6523;Suspensão;Óleo de suspensão | Retentor;92,25;70,96;163,21;242;78,79;Cartão de débito;Leandro Alves;Concluído
+ATD0062;19/05/2024;CLI024;João Oliveira;Yamaha;NMAX 160;2023;SIM9022;Suspensão;Retentor | Óleo de suspensão;97,36;65,92;163,28;220;56,72;Cartão de crédito;André Costa;Concluído
+ATD0104;21/05/2024;CLI003;Fernanda Reis;Yamaha;Lander 250;2016;SIM3626;Suspensão;Óleo de suspensão;84,43;59,87;144,3;198;53,7;Cartão de débito;André Costa;Concluído
+ATD0228;24/05/2024;CLI022;Amanda Freitas;Honda;CB 300F;2025;SIM6500;Revisão geral;Vela de ignição;78,78;71,44;150,22;225;74,78;Dinheiro;Marcos Silva;Concluído
+ATD0087;26/05/2024;CLI014;Olivia Gomes;Honda;CG 160 Fan;2016;SIM6585;Alinhamento;Pesos de balanceamento;19,16;31,21;50,37;110;59,63;Cartão de crédito;Rafael Souza;Concluído
+ATD0094;29/05/2024;CLI022;Kaique Andrade;Honda;Biz 125;2017;SIM6295;Revisão geral;Filtro de ar | Vela de ignição | Óleo 10W30 1L;97,92;71,61;169,53;250;80,47;Cartão de débito;Pedro Henrique;Concluído
+ATD0105;30/05/2024;CLI002;Mariana Nunes;Honda;Bros 160;2020;SIM9224;Suspensão;Óleo de suspensão;91,85;41,79;133,64;198;64,36;Cartão de débito;Pedro Henrique;Concluído
+ATD0097;03/06/2024;CLI008;Daniela Lopes;Yamaha;NMAX 160;2016;SIM8172;Embreagem;Discos de embreagem;82,38;67,29;149,67;220;70,33;Dinheiro;Leandro Alves;Concluído
+ATD0061;06/06/2024;CLI018;Eduarda Costa;Honda;Bros 160;2022;SIM7284;Troca de corrente;Kit relação;70,19;32,74;102,93;150;47,07;Cartão de crédito;Leandro Alves;Concluído
+ATD0233;06/06/2024;CLI001;Gabriela Martins;Suzuki;Burgman 125;2022;SIM3798;Troca de óleo;Óleo 10W30 1L;30,82;15,93;46,75;72;25,25;Cartão de débito;Marcos Silva;Concluído
+ATD0203;08/06/2024;CLI002;Heitor Ribeiro;Honda;Biz 125;2019;SIM2412;Troca de corrente;Kit relação;79;47,33;126,33;165;38,67;Dinheiro;Marcos Silva;Concluído
+ATD0098;11/06/2024;CLI004;Samuel Moreira;Suzuki;Burgman 125;2015;SIM7333;Troca de pneu;Pneu traseiro | Câmara de ar;43,48;34,61;78,09;120;41,91;Cartão de débito;Rafael Souza;Concluído
+ATD0058;13/06/2024;CLI009;Karen Ferreira;Yamaha;Lander 250;2015;SIM2899;Revisão geral;Óleo 10W30 1L | Filtro de ar;97,86;85,89;183,75;275;91,25;Dinheiro;Leandro Alves;Concluído
+ATD0206;19/06/2024;CLI028;Igor Monteiro;Honda;Biz 125;2018;SIM1201;Troca de pneu;Pneu traseiro;48,69;36,62;85,31;120;34,69;Cartão de crédito;Marcos Silva;Concluído
+ATD0032;22/06/2024;CLI010;Heitor Ribeiro;Yamaha;NMAX 160;2016;SIM4262;Sistema elétrico;Conector elétrico;65,3;48,35;113,65;180;66,35;Cartão de crédito;Marcos Silva;Concluído
+ATD0172;22/06/2024;CLI014;Isabela Santos;Honda;Bros 160;2017;SIM7899;Sistema elétrico;Lâmpada;57,96;39,99;97,95;180;82,05;Cartão de débito;André Costa;Concluído
+ATD0231;23/06/2024;CLI014;Amanda Freitas;Honda;Biz 125;2020;SIM3703;Troca de bateria;Bateria 6Ah;117,66;41,05;158,71;160;1,29;Transferência;André Costa;Concluído
+ATD0057;28/06/2024;CLI016;Lucas Barbosa;Suzuki;Burgman 125;2021;SIM7690;Troca de corrente;Kit relação;86,61;33,89;120,5;165;44,5;Cartão de débito;Rafael Souza;Concluído
+ATD0102;04/07/2024;CLI015;Vinicius Melo;Honda;Bros 160;2015;SIM5668;Suspensão;Óleo de suspensão | Retentor;118,01;53,64;171,65;264;92,35;Dinheiro;Pedro Henrique;Concluído
+ATD0049;08/07/2024;CLI010;Heitor Ribeiro;Yamaha;Lander 250;2024;SIM6912;Troca de óleo;Óleo 10W30 1L | Arruela do bujão;35,92;23,1;59,02;88;28,98;Cartão de crédito;Rafael Souza;Concluído
+ATD0140;09/07/2024;CLI010;Olivia Gomes;Suzuki;Burgman 125;2024;SIM9901;Troca de bateria;Bateria 6Ah;122,43;29,01;151,44;160;8,56;Transferência;André Costa;Concluído
+ATD0142;16/07/2024;CLI005;Paulo Azevedo;Honda;Biz 125;2021;SIM6301;Troca de óleo;Óleo 10W30 1L;42,28;22,19;64,47;88;23,53;Cartão de crédito;Marcos Silva;Concluído
+ATD0053;31/07/2024;CLI001;Nicolas Carvalho;Honda;CB 300F;2023;SIM8381;Alinhamento;Pesos de balanceamento;20,96;20,2;41,16;100;58,84;Transferência;André Costa;Concluído
+ATD0012;04/08/2024;CLI008;Heitor Ribeiro;Yamaha;NMAX 160;2022;SIM2049;Troca de bateria;Bateria 6Ah;117,03;37,74;154,77;160;5,23;Cartão de débito;Marcos Silva;Concluído
+ATD0017;06/08/2024;CLI023;Enzo Cardoso;Honda;Pop 110i;2019;SIM8973;Suspensão;Óleo de suspensão | Retentor;72,85;35,7;108,55;198;89,45;Cartão de crédito;Pedro Henrique;Concluído
+ATD0101;07/08/2024;CLI022;Karen Ferreira;Honda;CB 300F;2016;SIM3147;Troca de pneu;Pneu traseiro | Câmara de ar;44,93;42,24;87,17;132;44,83;Transferência;André Costa;Concluído
+ATD0078;09/08/2024;CLI018;Isabela Santos;Suzuki;Burgman 125;2015;SIM3858;Suspensão;Retentor | Óleo de suspensão;85,37;44,14;129,51;220;90,49;Pix;Marcos Silva;Concluído
+ATD0034;12/08/2024;CLI022;Rafaela Dias;Honda;Biz 125;2022;SIM6198;Troca de óleo;Arruela do bujão;41,55;24,77;66,32;96;29,68;Dinheiro;Leandro Alves;Concluído
+ATD0222;12/08/2024;CLI026;Enzo Cardoso;Honda;CB 300F;2017;SIM6878;Alinhamento;Pesos de balanceamento;21,04;32,72;53,76;110;56,24;Transferência;Marcos Silva;Concluído
+ATD0027;15/08/2024;CLI013;Karen Ferreira;Yamaha;Fazer 250;2018;SIM5564;Troca de óleo;Óleo 10W30 1L;36,76;25,95;62,71;88;25,29;Pix;Rafael Souza;Concluído
+ATD0122;18/08/2024;CLI020;Samuel Moreira;Yamaha;Factor 150;2018;SIM2530;Troca de pneu;Pneu traseiro | Câmara de ar;60,4;42,97;103,37;144;40,63;Transferência;Pedro Henrique;Concluído
+ATD0013;23/08/2024;CLI003;Rafaela Dias;Yamaha;Fazer 250;2016;SIM4899;Alinhamento;Pesos de balanceamento;15,68;24,15;39,83;90;50,17;Cartão de débito;André Costa;Concluído
+ATD0054;25/08/2024;CLI004;Samuel Moreira;Yamaha;Fazer 250;2019;SIM4683;Revisão geral;Vela de ignição | Óleo 10W30 1L | Filtro de ar;100,79;60,89;161,68;250;88,32;Cartão de crédito;Rafael Souza;Concluído
+ATD0143;29/08/2024;CLI002;Caio Teixeira;Suzuki;Burgman 125;2015;SIM2936;Troca de pneu;Câmara de ar | Pneu traseiro;51,13;26,67;77,8;120;42,2;Dinheiro;Rafael Souza;Concluído
+ATD0026;30/08/2024;CLI006;Gustavo Correia;Yamaha;NMAX 160;2021;SIM2771;Suspensão;Óleo de suspensão;100,3;40,36;140,66;220;79,34;Dinheiro;Marcos Silva;Concluído
+ATD0211;31/08/2024;CLI029;Igor Monteiro;Yamaha;Factor 150;2016;SIM9515;Troca de pneu;Pneu traseiro;46,24;21,59;67,83;108;40,17;Dinheiro;Rafael Souza;Concluído
+ATD0210;08/09/2024;CLI028;Enzo Cardoso;Honda;CG 160 Fan;2020;SIM6038;Troca de óleo;Arruela do bujão;33;22,51;55,51;88;32,49;Pix;Pedro Henrique;Concluído
+ATD0219;08/09/2024;CLI014;Gabriela Martins;Honda;CG 160 Fan;2016;SIM9614;Sistema elétrico;Fusível | Lâmpada;69,61;50,91;120,52;198;77,48;Cartão de crédito;Leandro Alves;Concluído
+ATD0178;11/09/2024;CLI026;Nicolas Carvalho;Suzuki;Burgman 125;2025;SIM2735;Sistema elétrico;Conector elétrico | Fusível | Lâmpada;58,49;47,84;106,33;180;73,67;Pix;Marcos Silva;Concluído
+ATD0199;11/09/2024;CLI017;Vinicius Melo;Honda;CG 160 Fan;2025;SIM9348;Alinhamento;Pesos de balanceamento;25,59;26,39;51,98;120;68,02;Cartão de crédito;André Costa;Concluído
+ATD0016;12/09/2024;CLI003;Kaique Andrade;Yamaha;Lander 250;2016;SIM4872;Troca de bateria;Bateria 6Ah;97,31;43,28;140,59;144;3,41;Cartão de crédito;André Costa;Concluído
+ATD0229;12/09/2024;CLI006;Juliana Pires;Honda;CG 160 Fan;2015;SIM7783;Sistema elétrico;Fusível | Conector elétrico;60,25;35,12;95,37;180;84,63;Dinheiro;André Costa;Concluído
+ATD0042;19/09/2024;CLI030;João Oliveira;Honda;Biz 125;2017;SIM7149;Freios;Pastilha de freio | Fluido de freio;56,75;44,09;100,84;140;39,16;Dinheiro;Pedro Henrique;Concluído
+ATD0235;26/09/2024;CLI022;Lucas Barbosa;Honda;CG 160 Fan;2017;SIM9871;Troca de pneu;Pneu traseiro;41,3;26,11;67,41;120;52,59;Dinheiro;Leandro Alves;Concluído
+ATD0023;27/09/2024;CLI002;Ana Souza;Honda;Biz 125;2025;SIM6464;Troca de corrente;Kit relação;78,51;44,77;123,28;150;26,72;Cartão de crédito;Rafael Souza;Concluído
+ATD0021;28/09/2024;CLI027;Samuel Moreira;Yamaha;NMAX 160;2019;SIM5956;Troca de óleo;Arruela do bujão;39;24,25;63,25;80;16,75;Transferência;Leandro Alves;Concluído
+ATD0126;30/09/2024;CLI027;Karen Ferreira;Honda;Pop 110i;2024;SIM6123;Troca de pneu;Pneu traseiro | Câmara de ar;39,56;26,48;66,04;120;53,96;Cartão de crédito;Pedro Henrique;Concluído
+ATD0072;06/10/2024;CLI003;Eduarda Costa;Yamaha;Factor 150;2020;SIM4696;Suspensão;Óleo de suspensão;101,18;68,68;169,86;220;50,14;Dinheiro;Leandro Alves;Concluído
+ATD0089;06/10/2024;CLI002;Heitor Ribeiro;Yamaha;Factor 150;2025;SIM7475;Revisão geral;Vela de ignição | Filtro de ar | Óleo 10W30 1L;100,79;72,06;172,85;300;127,15;Transferência;Marcos Silva;Concluído
+ATD0163;08/10/2024;CLI017;Eduarda Costa;Honda;Pop 110i;2017;SIM4948;Troca de corrente;Kit relação;59,86;44,08;103,94;150;46,06;Cartão de crédito;Leandro Alves;Concluído
+ATD0076;13/10/2024;CLI018;Juliana Pires;Yamaha;Fazer 250;2020;SIM6876;Troca de óleo;Arruela do bujão;32,03;19,38;51,41;80;28,59;Pix;André Costa;Concluído
+ATD0221;14/10/2024;CLI022;Heitor Ribeiro;Yamaha;Fazer 250;2017;SIM5366;Troca de óleo;Óleo 10W30 1L;38,84;25,29;64,13;88;23,87;Transferência;Marcos Silva;Concluído
+ATD0158;16/10/2024;CLI026;Enzo Cardoso;Yamaha;NMAX 160;2023;SIM8692;Troca de pneu;Câmara de ar | Pneu traseiro;56,41;32,14;88,55;144;55,45;Cartão de débito;Pedro Henrique;Concluído
+ATD0139;21/10/2024;CLI014;Juliana Pires;Suzuki;Burgman 125;2018;SIM3880;Revisão geral;Vela de ignição | Óleo 10W30 1L | Filtro de ar;95,96;43,32;139,28;225;85,72;Pix;André Costa;Concluído
+ATD0227;28/10/2024;CLI020;Karen Ferreira;Honda;Pop 110i;2024;SIM4619;Troca de óleo;Óleo 10W30 1L;35,74;22,52;58,26;72;13,74;Transferência;Marcos Silva;Concluído
+ATD0197;02/11/2024;CLI015;Lucas Barbosa;Honda;Biz 125;2023;SIM4490;Troca de óleo;Óleo 10W30 1L;36,49;21,98;58,47;80;21,53;Cartão de crédito;André Costa;Concluído
+ATD0155;03/11/2024;CLI008;Isabela Santos;Yamaha;Lander 250;2021;SIM4331;Suspensão;Retentor | Óleo de suspensão;98,26;67,77;166,03;220;53,97;Cartão de débito;Marcos Silva;Concluído
+ATD0090;04/11/2024;CLI006;Eduarda Costa;Honda;Biz 125;2015;SIM7229;Troca de bateria;Bateria 6Ah;118,72;35,28;154;160;6;Transferência;Pedro Henrique;Concluído
+ATD0069;05/11/2024;CLI001;Helena Batista;Honda;Pop 110i;2024;SIM7484;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;42,58;17,15;59,73;88;28,27;Cartão de débito;Marcos Silva;Concluído
+ATD0103;12/11/2024;CLI017;Rafaela Dias;Suzuki;Burgman 125;2022;SIM7859;Embreagem;Junta da tampa | Discos de embreagem;104,83;45,58;150,41;220;69,59;Cartão de crédito;Pedro Henrique;Concluído
+ATD0093;13/11/2024;CLI029;Fernanda Reis;Yamaha;Lander 250;2025;SIM6724;Freios;Pastilha de freio;52,25;28,5;80,75;140;59,25;Cartão de débito;Pedro Henrique;Concluído
+ATD0020;17/11/2024;CLI015;Vinicius Melo;Honda;Bros 160;2020;SIM2638;Revisão geral;Óleo 10W30 1L;92,93;74,35;167,28;275;107,72;Pix;Leandro Alves;Concluído
+ATD0170;20/11/2024;CLI003;Felipe Rocha;Yamaha;NMAX 160;2019;SIM8061;Troca de pneu;Pneu traseiro;34,49;24,1;58,59;108;49,41;Dinheiro;Leandro Alves;Concluído
+ATD0153;24/11/2024;CLI021;Caio Teixeira;Honda;Pop 110i;2019;SIM7999;Revisão geral;Óleo 10W30 1L | Vela de ignição;108,84;63,24;172,08;250;77,92;Transferência;André Costa;Concluído
+ATD0088;28/11/2024;CLI009;Olivia Gomes;Honda;CB 300F;2017;SIM7947;Freios;Pastilha de freio;67,91;51,02;118,93;168;49,07;Dinheiro;Leandro Alves;Concluído
+ATD0215;01/12/2024;CLI001;Mariana Nunes;Honda;CG 160 Fan;2025;SIM8408;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;39,92;18,84;58,76;80;21,24;Transferência;Leandro Alves;Concluído
+ATD0174;03/12/2024;CLI016;Karen Ferreira;Suzuki;Burgman 125;2017;SIM3910;Troca de pneu;Câmara de ar | Pneu traseiro;54,18;39,64;93,82;132;38,18;Dinheiro;Rafael Souza;Concluído
+ATD0037;04/12/2024;CLI016;Ana Souza;Honda;Pop 110i;2024;SIM6763;Troca de corrente;Kit relação;66,89;48,94;115,83;165;49,17;Cartão de débito;André Costa;Concluído
+ATD0157;06/12/2024;CLI020;Daniela Lopes;Honda;Biz 125;2022;SIM4350;Revisão geral;Vela de ignição;78,11;46,49;124,6;225;100,4;Dinheiro;Pedro Henrique;Concluído
+ATD0154;18/12/2024;CLI013;Felipe Rocha;Honda;Pop 110i;2021;SIM9813;Troca de bateria;Bateria 6Ah;131,37;39,53;170,9;176;5,1;Dinheiro;Pedro Henrique;Concluído
+ATD0063;19/12/2024;CLI002;Karen Ferreira;Yamaha;Fazer 250;2018;SIM8749;Revisão geral;Filtro de ar | Óleo 10W30 1L | Vela de ignição;109,8;93,18;202,98;300;97,02;Dinheiro;André Costa;Cancelado
+ATD0168;20/12/2024;CLI021;Isabela Santos;Suzuki;Burgman 125;2024;SIM8381;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;35,41;16,78;52,19;88;35,81;Dinheiro;Pedro Henrique;Concluído
+ATD0189;22/12/2024;CLI020;Eduarda Costa;Yamaha;Fazer 250;2018;SIM4385;Suspensão;Óleo de suspensão | Retentor;79,52;63,19;142,71;198;55,29;Cartão de crédito;Marcos Silva;Concluído
+ATD0085;26/12/2024;CLI025;Isabela Santos;Yamaha;Fazer 250;2016;SIM4705;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;38,38;26,11;64,49;96;31,51;Dinheiro;Leandro Alves;Concluído
+ATD0223;26/12/2024;CLI002;Carla Mendes;Honda;Bros 160;2023;SIM1920;Embreagem;Discos de embreagem | Junta da tampa;91,05;75,07;166,12;240;73,88;Cartão de crédito;Leandro Alves;Concluído
+ATD0164;28/12/2024;CLI008;João Oliveira;Honda;Bros 160;2024;SIM2320;Revisão geral;Vela de ignição;91,3;86,43;177,73;275;97,27;Pix;Marcos Silva;Concluído
+ATD0046;29/12/2024;CLI003;Heitor Ribeiro;Yamaha;Factor 150;2023;SIM7658;Freios;Pastilha de freio;51,36;36,88;88,24;140;51,76;Dinheiro;Leandro Alves;Concluído
+ATD0079;01/01/2025;CLI017;Diego Alves;Yamaha;Factor 150;2015;SIM2041;Freios;Fluido de freio;56,47;25,51;81,98;140;58,02;Dinheiro;André Costa;Concluído
+ATD0173;04/01/2025;CLI010;Ana Souza;Suzuki;Burgman 125;2018;SIM7483;Revisão geral;Óleo 10W30 1L | Vela de ignição;101,3;62,35;163,65;250;86,35;Cartão de débito;Leandro Alves;Concluído
+ATD0025;08/01/2025;CLI025;Samuel Moreira;Yamaha;Fazer 250;2025;SIM7658;Troca de bateria;Bateria 6Ah;110,85;30,16;141,01;144;2,99;Transferência;Pedro Henrique;Concluído
+ATD0130;09/01/2025;CLI023;Karen Ferreira;Honda;CG 160 Fan;2015;SIM8761;Freios;Pastilha de freio;56,69;33,07;89,76;140;50,24;Transferência;André Costa;Concluído
+ATD0156;14/01/2025;CLI007;Gustavo Correia;Suzuki;Burgman 125;2024;SIM4555;Troca de óleo;Óleo 10W30 1L;30,29;18,62;48,91;80;31,09;Dinheiro;Pedro Henrique;Concluído
+ATD0195;15/01/2025;CLI007;Paulo Azevedo;Yamaha;Fazer 250;2021;SIM2276;Sistema elétrico;Lâmpada | Conector elétrico | Fusível;56,26;48,17;104,43;180;75,57;Cartão de crédito;Leandro Alves;Concluído
+ATD0084;16/01/2025;CLI012;Igor Monteiro;Yamaha;Lander 250;2020;SIM7929;Suspensão;Óleo de suspensão;93,74;82,88;176,62;264;87,38;Pix;Rafael Souza;Concluído
+ATD0010;17/01/2025;CLI004;Kaique Andrade;Honda;CG 160 Fan;2024;SIM6947;Freios;Fluido de freio | Pastilha de freio;74,98;51,94;126,92;168;41,08;Cartão de débito;Pedro Henrique;Concluído
+ATD0169;19/01/2025;CLI003;Isabela Santos;Suzuki;Burgman 125;2019;SIM3526;Troca de pneu;Pneu traseiro;56,6;27,65;84,25;144;59,75;Dinheiro;Pedro Henrique;Concluído
+ATD0230;19/01/2025;CLI010;Ana Souza;Yamaha;Fazer 250;2017;SIM6221;Troca de óleo;Óleo 10W30 1L | Arruela do bujão;41,83;22,96;64,79;88;23,21;Cartão de débito;Marcos Silva;Concluído
+ATD0165;21/01/2025;CLI019;Igor Monteiro;Honda;Biz 125;2022;SIM2562;Alinhamento;Pesos de balanceamento;18,74;25,06;43,8;90;46,2;Transferência;Marcos Silva;Concluído
+ATD0177;21/01/2025;CLI023;Juliana Pires;Yamaha;Lander 250;2021;SIM9796;Troca de óleo;Arruela do bujão;41,74;22,67;64,41;96;31,59;Transferência;Marcos Silva;Concluído
+ATD0040;23/01/2025;CLI016;Ana Souza;Honda;Pop 110i;2019;SIM9837;Revisão geral;Filtro de ar | Óleo 10W30 1L;99,07;78,81;177,88;275;97,12;Pix;Rafael Souza;Concluído
+ATD0003;24/01/2025;CLI003;Samuel Moreira;Honda;Bros 160;2023;SIM5803;Troca de óleo;Arruela do bujão;36,09;23,44;59,53;80;20,47;Transferência;Rafael Souza;Concluído
+ATD0133;24/01/2025;CLI011;Nicolas Carvalho;Honda;Biz 125;2018;SIM3481;Troca de óleo;Arruela do bujão;30,08;25,02;55,1;80;24,9;Dinheiro;Pedro Henrique;Concluído
+ATD0149;26/01/2025;CLI018;Mariana Nunes;Yamaha;Lander 250;2017;SIM9664;Troca de pneu;Pneu traseiro | Câmara de ar;47,65;36,38;84,03;132;47,97;Cartão de crédito;Pedro Henrique;Concluído
+ATD0220;26/01/2025;CLI006;Ana Souza;Yamaha;NMAX 160;2024;SIM6224;Freios;Fluido de freio | Pastilha de freio;54,66;40,52;95,18;140;44,82;Transferência;Pedro Henrique;Concluído
+ATD0207;27/01/2025;CLI011;Heitor Ribeiro;Yamaha;Lander 250;2025;SIM7819;Troca de bateria;Bateria 6Ah;124,23;48,01;172,24;160;-12,24;Cartão de débito;Rafael Souza;Concluído
+ATD0113;30/01/2025;CLI003;Nicolas Carvalho;Yamaha;Lander 250;2019;SIM3956;Troca de pneu;Câmara de ar;44,95;29,96;74,91;120;45,09;Transferência;Rafael Souza;Concluído
+ATD0213;06/02/2025;CLI004;Eduarda Costa;Honda;Biz 125;2018;SIM2731;Sistema elétrico;Conector elétrico;61,45;39,25;100,7;180;79,3;Cartão de crédito;André Costa;Concluído
+ATD0073;08/02/2025;CLI022;Heitor Ribeiro;Yamaha;Factor 150;2024;SIM8724;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;37,26;22,23;59,49;96;36,51;Pix;Leandro Alves;Concluído
+ATD0218;08/02/2025;CLI015;Juliana Pires;Yamaha;Fazer 250;2017;SIM3435;Troca de corrente;Kit relação;81,23;33,69;114,92;165;50,08;Pix;Leandro Alves;Concluído
+ATD0167;11/02/2025;CLI025;Enzo Cardoso;Honda;Pop 110i;2025;SIM3292;Troca de bateria;Bateria 6Ah;98,86;34,19;133,05;160;26,95;Pix;Leandro Alves;Concluído
+ATD0083;12/02/2025;CLI003;Carla Mendes;Yamaha;Factor 150;2020;SIM2398;Troca de pneu;Câmara de ar;38,22;24,17;62,39;108;45,61;Pix;André Costa;Concluído
+ATD0031;19/02/2025;CLI015;Olivia Gomes;Suzuki;Burgman 125;2024;SIM4501;Alinhamento;Pesos de balanceamento;16,94;18,85;35,79;90;54,21;Transferência;André Costa;Concluído
+ATD0214;20/02/2025;CLI006;Gustavo Correia;Yamaha;Factor 150;2022;SIM5984;Troca de óleo;Óleo 10W30 1L | Arruela do bujão;39,88;16,73;56,61;80;23,39;Transferência;Marcos Silva;Concluído
+ATD0171;21/02/2025;CLI014;Mariana Nunes;Suzuki;Burgman 125;2020;SIM2387;Troca de óleo;Óleo 10W30 1L | Arruela do bujão;30,12;13,9;44,02;72;27,98;Transferência;Pedro Henrique;Concluído
+ATD0240;24/02/2025;CLI002;Mariana Nunes;Honda;CB 300F;2019;SIM6431;Revisão geral;Óleo 10W30 1L | Filtro de ar;106,76;67,71;174,47;275;100,53;Cartão de crédito;Marcos Silva;Concluído
+ATD0159;27/02/2025;CLI007;Karen Ferreira;Yamaha;Lander 250;2024;SIM4768;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;37,53;14,58;52,11;80;27,89;Dinheiro;Leandro Alves;Concluído
+ATD0052;02/03/2025;CLI010;Talita Castro;Honda;Bros 160;2022;SIM1986;Alinhamento;Pesos de balanceamento;22,02;30,38;52,4;120;67,6;Transferência;Marcos Silva;Concluído
+ATD0109;02/03/2025;CLI028;Paulo Azevedo;Yamaha;Lander 250;2023;SIM1713;Troca de óleo;Arruela do bujão;31,72;16,59;48,31;72;23,69;Dinheiro;Rafael Souza;Concluído
+ATD0132;02/03/2025;CLI019;Paulo Azevedo;Suzuki;Burgman 125;2024;SIM3793;Alinhamento;Pesos de balanceamento;18,52;19,55;38,07;90;51,93;Transferência;Leandro Alves;Concluído
+ATD0185;04/03/2025;CLI016;João Oliveira;Yamaha;Lander 250;2025;SIM3298;Alinhamento;Pesos de balanceamento;23,16;24,72;47,88;120;72,12;Cartão de crédito;Rafael Souza;Concluído
+ATD0038;05/03/2025;CLI016;Ana Souza;Honda;Bros 160;2018;SIM7371;Troca de corrente;Kit relação;91,56;55,02;146,58;180;33,42;Cartão de débito;André Costa;Concluído
+ATD0108;05/03/2025;CLI010;Nicolas Carvalho;Honda;Bros 160;2024;SIM1025;Sistema elétrico;Lâmpada | Conector elétrico | Fusível;77;42,23;119,23;216;96,77;Transferência;Rafael Souza;Concluído
+ATD0148;09/03/2025;CLI014;Felipe Rocha;Honda;Biz 125;2022;SIM3218;Troca de pneu;Câmara de ar;41;20,35;61,35;108;46,65;Dinheiro;Rafael Souza;Cancelado
+ATD0048;11/03/2025;CLI024;Gabriela Martins;Yamaha;Factor 150;2019;SIM6169;Embreagem;Discos de embreagem | Junta da tampa;96,82;66,82;163,64;240;76,36;Pix;Leandro Alves;Concluído
+ATD0009;21/03/2025;CLI028;Amanda Freitas;Yamaha;Factor 150;2023;SIM5889;Troca de óleo;Óleo 10W30 1L;35,79;21,79;57,58;72;14,42;Transferência;Leandro Alves;Concluído
+ATD0056;24/03/2025;CLI008;Caio Teixeira;Suzuki;Burgman 125;2019;SIM1339;Troca de óleo;Óleo 10W30 1L;35,18;20,36;55,54;72;16,46;Cartão de débito;Leandro Alves;Concluído
+ATD0024;28/03/2025;CLI019;Samuel Moreira;Honda;CB 300F;2023;SIM3426;Alinhamento;Pesos de balanceamento;22,4;21,52;43,92;110;66,08;Dinheiro;Pedro Henrique;Concluído
+ATD0198;29/03/2025;CLI011;Gustavo Correia;Honda;Biz 125;2024;SIM3290;Suspensão;Óleo de suspensão | Retentor;90,64;39,52;130,16;198;67,84;Cartão de crédito;Rafael Souza;Concluído
+ATD0194;15/04/2025;CLI006;Igor Monteiro;Honda;Pop 110i;2018;SIM5489;Troca de óleo;Arruela do bujão;34,38;14,41;48,79;80;31,21;Pix;Rafael Souza;Concluído
+ATD0216;18/04/2025;CLI012;Caio Teixeira;Yamaha;Fazer 250;2017;SIM2376;Troca de óleo;Arruela do bujão;31,03;15,09;46,12;80;33,88;Transferência;Leandro Alves;Concluído
+ATD0125;20/04/2025;CLI017;Samuel Moreira;Yamaha;NMAX 160;2020;SIM2739;Troca de óleo;Óleo 10W30 1L | Arruela do bujão;37,51;28,86;66,37;96;29,63;Cartão de débito;Pedro Henrique;Concluído
+ATD0039;23/04/2025;CLI021;Nicolas Carvalho;Suzuki;Burgman 125;2024;SIM3223;Troca de bateria;Bateria 6Ah;133,35;58,94;192,29;192;-0,29;Dinheiro;Pedro Henrique;Concluído
+ATD0095;25/04/2025;CLI015;Olivia Gomes;Yamaha;NMAX 160;2023;SIM1616;Troca de pneu;Câmara de ar;49;31,54;80,54;120;39,46;Pix;Rafael Souza;Concluído
+ATD0033;01/05/2025;CLI013;Heitor Ribeiro;Suzuki;Burgman 125;2018;SIM3417;Alinhamento;Pesos de balanceamento;17,76;27,37;45,13;90;44,87;Pix;Marcos Silva;Concluído
+ATD0047;02/05/2025;CLI010;Caio Teixeira;Yamaha;Factor 150;2018;SIM7046;Sistema elétrico;Conector elétrico | Lâmpada;70,39;36,12;106,51;198;91,49;Dinheiro;Leandro Alves;Concluído
+ATD0111;05/05/2025;CLI026;Gabriela Martins;Honda;Bros 160;2015;SIM1686;Sistema elétrico;Lâmpada | Conector elétrico;56,48;51,96;108,44;180;71,56;Cartão de débito;Rafael Souza;Concluído
+ATD0120;05/05/2025;CLI015;Caio Teixeira;Yamaha;NMAX 160;2025;SIM9476;Troca de corrente;Kit relação;84,47;31,4;115,87;165;49,13;Cartão de débito;Pedro Henrique;Concluído
+ATD0060;11/05/2025;CLI003;Heitor Ribeiro;Yamaha;Factor 150;2023;SIM2858;Troca de óleo;Arruela do bujão;45,77;26,82;72,59;96;23,41;Dinheiro;Marcos Silva;Concluído
+ATD0226;13/05/2025;CLI019;Helena Batista;Suzuki;Burgman 125;2020;SIM3872;Sistema elétrico;Conector elétrico;69,04;46,56;115,6;180;64,4;Dinheiro;Rafael Souza;Concluído
+ATD0066;14/05/2025;CLI004;Fernanda Reis;Yamaha;Factor 150;2018;SIM2646;Suspensão;Óleo de suspensão;83,85;42,15;126;198;72;Dinheiro;Pedro Henrique;Concluído
+ATD0160;26/05/2025;CLI006;Eduarda Costa;Honda;Bros 160;2022;SIM9954;Alinhamento;Pesos de balanceamento;18,54;29,5;48,04;100;51,96;Dinheiro;Pedro Henrique;Concluído
+ATD0144;29/05/2025;CLI005;Paulo Azevedo;Yamaha;Factor 150;2020;SIM3509;Troca de bateria;Bateria 6Ah;116,28;43,11;159,39;160;0,61;Dinheiro;Leandro Alves;Concluído
+ATD0035;31/05/2025;CLI025;Fernanda Reis;Honda;Bros 160;2022;SIM9540;Troca de pneu;Pneu traseiro | Câmara de ar;53,12;29,13;82,25;144;61,75;Dinheiro;Pedro Henrique;Concluído
+ATD0162;01/06/2025;CLI018;Samuel Moreira;Suzuki;Burgman 125;2022;SIM7739;Troca de pneu;Pneu traseiro | Câmara de ar;41,93;29,52;71,45;108;36,55;Pix;Marcos Silva;Concluído
+ATD0028;05/06/2025;CLI020;Nicolas Carvalho;Yamaha;Factor 150;2017;SIM6663;Troca de pneu;Pneu traseiro | Câmara de ar;51,26;26,48;77,74;144;66,26;Cartão de débito;André Costa;Concluído
+ATD0179;06/06/2025;CLI012;Ana Souza;Honda;Bros 160;2020;SIM8909;Freios;Fluido de freio | Pastilha de freio;67,59;43,77;111,36;168;56,64;Pix;Rafael Souza;Concluído
+ATD0029;07/06/2025;CLI014;Carla Mendes;Honda;Pop 110i;2015;SIM6409;Troca de óleo;Arruela do bujão;38,09;17,88;55,97;96;40,03;Transferência;Rafael Souza;Concluído
+ATD0080;09/06/2025;CLI021;Ana Souza;Honda;CG 160 Fan;2025;SIM1996;Alinhamento;Pesos de balanceamento;22,03;34,36;56,39;110;53,61;Dinheiro;André Costa;Concluído
+ATD0127;11/06/2025;CLI007;Talita Castro;Honda;Pop 110i;2023;SIM6781;Troca de corrente;Kit relação;69,94;28,89;98,83;150;51,17;Pix;Marcos Silva;Concluído
+ATD0131;11/06/2025;CLI016;Helena Batista;Suzuki;Burgman 125;2019;SIM1272;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;39,71;22,56;62,27;96;33,73;Cartão de débito;Rafael Souza;Concluído
+ATD0237;13/06/2025;CLI026;Gabriela Martins;Honda;Bros 160;2017;SIM3067;Freios;Pastilha de freio;59,02;52,57;111,59;168;56,41;Pix;André Costa;Concluído
+ATD0225;22/06/2025;CLI010;Karen Ferreira;Honda;Pop 110i;2024;SIM3235;Suspensão;Óleo de suspensão;77,93;61,75;139,68;198;58,32;Cartão de crédito;André Costa;Concluído
+ATD0224;23/06/2025;CLI002;Ana Souza;Honda;CB 300F;2020;SIM3420;Troca de corrente;Kit relação;78,78;31,23;110,01;150;39,99;Transferência;Pedro Henrique;Concluído
+ATD0082;27/06/2025;CLI015;Juliana Pires;Honda;Biz 125;2025;SIM4743;Revisão geral;Vela de ignição | Óleo 10W30 1L | Filtro de ar;117,61;58,17;175,78;300;124,22;Dinheiro;Rafael Souza;Concluído
+ATD0138;27/06/2025;CLI014;Amanda Freitas;Honda;Bros 160;2016;SIM8793;Revisão geral;Óleo 10W30 1L | Vela de ignição | Filtro de ar;82,25;59,47;141,72;250;108,28;Dinheiro;Pedro Henrique;Concluído
+ATD0190;29/06/2025;CLI025;Gustavo Correia;Yamaha;Factor 150;2019;SIM7743;Revisão geral;Filtro de ar | Óleo 10W30 1L | Vela de ignição;102,66;95,12;197,78;300;102,22;Pix;Rafael Souza;Concluído
+ATD0050;30/06/2025;CLI019;João Oliveira;Honda;CB 300F;2025;SIM8690;Troca de óleo;Óleo 10W30 1L | Arruela do bujão;35,98;18,54;54,52;72;17,48;Dinheiro;André Costa;Concluído
+ATD0193;01/07/2025;CLI026;Karen Ferreira;Yamaha;NMAX 160;2019;SIM1793;Troca de pneu;Pneu traseiro | Câmara de ar;54,32;32,9;87,22;132;44,78;Pix;Marcos Silva;Concluído
+ATD0183;03/07/2025;CLI019;Diego Alves;Honda;Bros 160;2023;SIM6700;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;31,82;15,68;47,5;80;32,5;Cartão de débito;André Costa;Concluído
+ATD0075;04/07/2025;CLI021;Diego Alves;Yamaha;Lander 250;2021;SIM9017;Troca de óleo;Arruela do bujão;37,01;27,54;64,55;88;23,45;Transferência;André Costa;Concluído
+ATD0161;09/07/2025;CLI014;Eduarda Costa;Honda;Biz 125;2025;SIM4791;Embreagem;Discos de embreagem;77,05;53,54;130,59;180;49,41;Pix;Pedro Henrique;Concluído
+ATD0112;10/07/2025;CLI004;Gustavo Correia;Yamaha;NMAX 160;2015;SIM7029;Troca de corrente;Kit relação;67,79;27,91;95,7;135;39,3;Dinheiro;André Costa;Concluído
+ATD0146;14/07/2025;CLI022;Gabriela Martins;Yamaha;NMAX 160;2023;SIM9008;Troca de bateria;Bateria 6Ah;112,4;32,16;144,56;160;15,44;Pix;Leandro Alves;Concluído
+ATD0145;16/07/2025;CLI017;Daniela Lopes;Yamaha;Fazer 250;2025;SIM6927;Troca de bateria;Bateria 6Ah;143,96;56,75;200,71;192;-8,71;Pix;Leandro Alves;Concluído
+ATD0176;17/07/2025;CLI021;João Oliveira;Yamaha;Factor 150;2016;SIM4965;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;43,62;18,42;62,04;88;25,96;Cartão de débito;Pedro Henrique;Concluído
+ATD0121;18/07/2025;CLI005;João Oliveira;Yamaha;Lander 250;2015;SIM3697;Sistema elétrico;Conector elétrico;70,22;35,65;105,87;180;74,13;Cartão de crédito;Rafael Souza;Concluído
+ATD0209;20/07/2025;CLI012;Talita Castro;Yamaha;Factor 150;2024;SIM9083;Troca de pneu;Câmara de ar;40,96;31,07;72,03;120;47,97;Cartão de crédito;Leandro Alves;Concluído
+ATD0022;21/07/2025;CLI010;Vinicius Melo;Honda;Biz 125;2016;SIM4450;Revisão geral;Vela de ignição | Óleo 10W30 1L | Filtro de ar;96,76;44,73;141,49;225;83,51;Cartão de débito;Pedro Henrique;Concluído
+ATD0136;27/07/2025;CLI025;Gustavo Correia;Yamaha;Lander 250;2021;SIM3399;Troca de bateria;Bateria 6Ah;103;41,65;144,65;160;15,35;Cartão de débito;Marcos Silva;Concluído
+ATD0007;28/07/2025;CLI003;Fernanda Reis;Yamaha;NMAX 160;2018;SIM1771;Troca de corrente;Kit relação;82,2;47,11;129,31;180;50,69;Pix;Pedro Henrique;Concluído
+ATD0074;28/07/2025;CLI002;Bruno Lima;Honda;Bros 160;2019;SIM5986;Revisão geral;Filtro de ar | Óleo 10W30 1L | Vela de ignição;104,47;56,66;161,13;300;138,87;Dinheiro;Marcos Silva;Concluído
+ATD0011;03/08/2025;CLI018;Felipe Rocha;Yamaha;Lander 250;2017;SIM5342;Troca de bateria;Bateria 6Ah;105,89;42,37;148,26;144;-4,26;Transferência;Leandro Alves;Concluído
+ATD0116;03/08/2025;CLI017;Lucas Barbosa;Yamaha;NMAX 160;2022;SIM7521;Troca de óleo;Óleo 10W30 1L;36,88;25,03;61,91;80;18,09;Cartão de débito;Rafael Souza;Concluído
+ATD0166;03/08/2025;CLI030;Igor Monteiro;Yamaha;Factor 150;2023;SIM6152;Troca de corrente;Kit relação;71,02;37,24;108,26;135;26,74;Pix;Pedro Henrique;Concluído
+ATD0201;05/08/2025;CLI009;Gabriela Martins;Honda;Biz 125;2015;SIM1652;Troca de pneu;Pneu traseiro;56,96;41,3;98,26;144;45,74;Pix;André Costa;Concluído
+ATD0129;06/08/2025;CLI005;Diego Alves;Yamaha;Lander 250;2022;SIM7453;Alinhamento;Pesos de balanceamento;20,32;19,03;39,35;100;60,65;Cartão de débito;Rafael Souza;Concluído
+ATD0208;08/08/2025;CLI003;Juliana Pires;Yamaha;Fazer 250;2023;SIM8620;Troca de pneu;Câmara de ar;56,81;26,98;83,79;144;60,21;Cartão de débito;Rafael Souza;Concluído
+ATD0123;17/08/2025;CLI002;Amanda Freitas;Suzuki;Burgman 125;2015;SIM5336;Troca de óleo;Óleo 10W30 1L;44,78;25,41;70,19;96;25,81;Cartão de crédito;Leandro Alves;Concluído
+ATD0068;20/08/2025;CLI015;Lucas Barbosa;Honda;CG 160 Fan;2022;SIM5901;Troca de óleo;Óleo 10W30 1L | Arruela do bujão;40,09;21,5;61,59;88;26,41;Dinheiro;Rafael Souza;Concluído
+ATD0045;29/08/2025;CLI011;Ana Souza;Honda;Bros 160;2018;SIM9098;Revisão geral;Vela de ignição | Filtro de ar;104,43;48,03;152,46;250;97,54;Cartão de débito;Pedro Henrique;Concluído
+ATD0128;03/09/2025;CLI024;Lucas Barbosa;Honda;Biz 125;2021;SIM7606;Troca de bateria;Bateria 6Ah;113,22;31,88;145,1;176;30,9;Cartão de débito;Marcos Silva;Concluído
+ATD0204;15/09/2025;CLI006;Lucas Barbosa;Honda;CG 160 Fan;2017;SIM3079;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;31;22,33;53,33;80;26,67;Cartão de débito;Marcos Silva;Concluído
+ATD0134;18/09/2025;CLI011;Felipe Rocha;Yamaha;Lander 250;2020;SIM8531;Troca de bateria;Bateria 6Ah;105,11;36,38;141,49;144;2,51;Transferência;Rafael Souza;Concluído
+ATD0186;26/09/2025;CLI014;Daniela Lopes;Yamaha;Fazer 250;2021;SIM8272;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;39,74;19,83;59,57;80;20,43;Dinheiro;Pedro Henrique;Concluído
+ATD0086;28/09/2025;CLI023;Fernanda Reis;Yamaha;Factor 150;2015;SIM6062;Alinhamento;Pesos de balanceamento;20,59;37,21;57,8;120;62,2;Cartão de débito;Rafael Souza;Concluído
+ATD0239;30/09/2025;CLI019;Fernanda Reis;Suzuki;Burgman 125;2024;SIM2654;Alinhamento;Pesos de balanceamento;19,44;22,1;41,54;110;68,46;Cartão de débito;Leandro Alves;Concluído
+ATD0043;04/10/2025;CLI018;Nicolas Carvalho;Honda;Biz 125;2024;SIM7071;Revisão geral;Filtro de ar;104,98;66,01;170,99;250;79,01;Pix;Leandro Alves;Concluído
+ATD0202;05/10/2025;CLI003;João Oliveira;Yamaha;Lander 250;2023;SIM2294;Freios;Fluido de freio;59,11;36,39;95,5;154;58,5;Transferência;Pedro Henrique;Concluído
+ATD0182;06/10/2025;CLI023;Gabriela Martins;Yamaha;Fazer 250;2022;SIM4371;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;37,29;24,92;62,21;88;25,79;Cartão de débito;Marcos Silva;Concluído
+ATD0175;10/10/2025;CLI030;Talita Castro;Yamaha;Factor 150;2021;SIM4273;Troca de corrente;Kit relação;91,11;40,61;131,72;180;48,28;Transferência;Leandro Alves;Concluído
+ATD0192;10/10/2025;CLI028;Fernanda Reis;Yamaha;NMAX 160;2022;SIM2526;Freios;Fluido de freio | Pastilha de freio;48,06;35,91;83,97;126;42,03;Dinheiro;Rafael Souza;Concluído
+ATD0001;16/10/2025;CLI002;Ana Souza;Honda;Biz 125;2025;SIM2535;Troca de óleo;Arruela do bujão;32,32;15,96;48,28;80;31,72;Cartão de crédito;Pedro Henrique;Concluído
+ATD0124;16/10/2025;CLI003;Daniela Lopes;Honda;Bros 160;2018;SIM1981;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;39,35;30,14;69,49;96;26,51;Cartão de crédito;André Costa;Concluído
+ATD0071;23/10/2025;CLI006;Gabriela Martins;Honda;CB 300F;2016;SIM3165;Troca de óleo;Arruela do bujão | Óleo 10W30 1L;33,11;20,34;53,45;88;34,55;Transferência;Rafael Souza;Concluído
+ATD0064;29/10/2025;CLI004;Rafaela Dias;Suzuki;Burgman 125;2020;SIM8486;Embreagem;Junta da tampa;106,54;43,49;150,03;220;69,97;Pix;Pedro Henrique;Concluído
+ATD0065;01/11/2025;CLI028;Caio Teixeira;Yamaha;NMAX 160;2024;SIM9742;Embreagem;Discos de embreagem | Junta da tampa;75,8;56,82;132,62;180;47,38;Dinheiro;Rafael Souza;Concluído
+ATD0099;03/11/2025;CLI010;Amanda Freitas;Suzuki;Burgman 125;2025;SIM7421;Embreagem;Junta da tampa;113,42;54,4;167,82;240;72,18;Cartão de crédito;Leandro Alves;Concluído
+ATD0091;15/11/2025;CLI019;Nicolas Carvalho;Honda;Pop 110i;2015;SIM7626;Freios;Pastilha de freio | Fluido de freio;47,97;35,77;83,74;126;42,26;Dinheiro;Rafael Souza;Concluído
+ATD0005;17/11/2025;CLI030;Amanda Freitas;Yamaha;Fazer 250;2017;SIM4598;Revisão geral;Filtro de ar | Vela de ignição;88,3;45,89;134,19;225;90,81;Cartão de débito;Marcos Silva;Concluído
+ATD0184;20/11/2025;CLI010;Diego Alves;Honda;CB 300F;2020;SIM3999;Freios;Pastilha de freio;61,91;36,77;98,68;140;41,32;Cartão de débito;Pedro Henrique;Concluído
+ATD0019;22/11/2025;CLI014;Caio Teixeira;Yamaha;Fazer 250;2024;SIM9565;Suspensão;Retentor;87,71;73,72;161,43;242;80,57;Cartão de débito;Rafael Souza;Concluído
+ATD0135;23/11/2025;CLI025;João Oliveira;Yamaha;Fazer 250;2019;SIM4396;Freios;Pastilha de freio | Fluido de freio;56,82;28,97;85,79;140;54,21;Dinheiro;Rafael Souza;Concluído
+ATD0008;27/11/2025;CLI022;Juliana Pires;Honda;Bros 160;2023;SIM9797;Troca de pneu;Pneu traseiro | Câmara de ar;39,1;28,45;67,55;108;40,45;Cartão de débito;Rafael Souza;Concluído
+ATD0196;27/11/2025;CLI013;Carla Mendes;Honda;Pop 110i;2017;SIM2678;Troca de pneu;Pneu traseiro | Câmara de ar;42,88;31,79;74,67;108;33,33;Pix;Rafael Souza;Concluído
+ATD0238;30/11/2025;CLI028;Isabela Santos;Honda;Biz 125;2016;SIM9514;Troca de pneu;Câmara de ar | Pneu traseiro;49,51;25,93;75,44;120;44,56;Dinheiro;Marcos Silva;Concluído
