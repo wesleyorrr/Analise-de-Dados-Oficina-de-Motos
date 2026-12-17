@@ -1,16 +1,18 @@
 # 🏍️ Oficina de Motos — Analytics
 
 ## Contexto
-Análise de **~2.500 atendimentos simulados** (2023–2024) de uma oficina de motos
-para responder perguntas operacionais e comerciais.
+Análise de **240 atendimentos** simulados (jan/2024 – nov/2025) de uma
+oficina de motos com 5 mecânicos, 30 clientes e 3 marcas (Honda, Yamaha, Suzuki).
 
 ## Perguntas respondidas
-1. Qual o faturamento mensal e total?
-2. Qual o ticket médio por serviço e por mecânico?
-3. Quais serviços concentram lucro?
-4. Existe sazonalidade (meses mais fortes)?
-5. Qual a taxa de retorno (retenção) de clientes?
-6. Qual a concentração de receita (top 20 clientes)?
+1. Faturamento, ticket médio e lucro bruto?
+2. Quais serviços são mais rentáveis?
+3. Existe sazonalidade?
+4. Qual a taxa de retorno (retenção)?
+5. Qual a concentração de receita?
+6. **Quais problemas de qualidade existem na base?**
+
+## Estrutura
 
 ## Decisões
 - Base **simulada** com sujeira controlada (nulos, duplicatas, negativos)

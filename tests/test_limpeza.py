@@ -1,25 +1,28 @@
 import pandas as pd
 from src.limpeza import limpar, validar
 
-def test_remove_duplicatas_nulos_e_negativos():
-    df = pd.DataFrame({
-        "id_atendimento": ["A1", "A1", "A2", "A3"],
-        "data":  pd.to_datetime(["2024-01-01", "2024-01-01", None, "2024-02-01"]),
-        "servico": ["Óleo", "Óleo", "Freio", "Pneu"],
-        "valor":   [100, 100, 200, -50],
-        "custo":   [40, 40, 80, 20],
+def _df():
+    return pd.DataFrame({
+        "atendimento_id":    ["A1", "A1", "A2", "A3", "A4"],
+        "data_atendimento":  pd.to_datetime(
+            ["2024-01-01", "2024-01-01", None, "2024-02-01", "2024-02-02"]),
+        "cliente_id":        ["C1", "C1", "C2", "C3", "C1"],
+        "cliente_nome":      ["Ana", "Ana", "Bia", "Caio", "Ana"],
+        "servico":           ["Óleo", "Óleo", "Freio", "Pneu", "Óleo"],
+        "custo_total_R$":    [40, 40, 80, 20, 50],
+        "valor_cobrado_R$":  [100, 100, 200, 150, 100],
+        "lucro_bruto_R$":    [60, 60, 120, 130, 50],
+        "status_atendimento": ["Concluído", "Concluído", "Concluído",
+                               "Cancelado", "Concluído"],
     })
-    out = limpar(df)
-    assert len(out) == 1
-    assert out.iloc[0]["id_atendimento"] == "A1"
-    assert "lucro" in out.columns
-    assert out["lucro"].iloc[0] == 60.0
 
-def test_validar_conta_corretamente():
-    df = pd.DataFrame({
-        "id_atendimento": ["A1", "A1"],
-        "data":  pd.to_datetime(["2024-01-01", "2024-01-01"]),
-        "servico": ["X", "X"], "valor": [10, 10], "custo": [5, 5],
-    })
-    v = validar(df)
+def test_remove_duplicata_nulo_e_cancelado():
+    out = limpar(_df())
+    # sobra: A1 (dedupe), A4 (A2 tem data nula, A3 cancelado)
+    assert set(out["atendimento_id"]) == {"A1", "A4"}
+    assert "margem_%" in out.columns
+
+def test_validar_conta_cancelados():
+    v = validar(_df())
     assert v["duplicatas_id"] == 1
+    assert v["cancelados"] == 1

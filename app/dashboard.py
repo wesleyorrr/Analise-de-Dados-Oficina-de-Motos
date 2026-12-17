@@ -5,27 +5,29 @@ sys.path.append(str(pathlib.Path(__file__).resolve().parents[1]))
 
 from src.limpeza import carregar, limpar
 from src.analise import (kpis, faturamento_mensal, ranking_servicos,
-                         ranking_mecanicos, retencao, concentracao_receita)
+                         ranking_mecanicos, retencao, concentracao_receita,
+                         margens_negativas)
 
 st.set_page_config(page_title="Oficina de Motos — Analytics", layout="wide")
 
 @st.cache_data
 def dados():
-    return limpar(carregar("data/raw/atendimentos.csv"))
+    return limpar(carregar("data/raw/base_oficina_motos_simulada.csv"))
 
 df = dados()
 st.title("🏍️ Oficina de Motos — Dashboard")
 
-# filtros
 c1, c2, c3 = st.columns(3)
-ini, fim = c1.date_input("Período", [df["data"].min(), df["data"].max()])
+ini, fim = c1.date_input("Período", [df["data_atendimento"].min(),
+                                      df["data_atendimento"].max()])
 serv = c2.multiselect("Serviço", sorted(df["servico"].unique()),
                       default=sorted(df["servico"].unique()))
 mec  = c3.multiselect("Mecânico", sorted(df["mecanico"].unique()),
                       default=sorted(df["mecanico"].unique()))
 
-f = df[(df["data"].dt.date >= ini) & (df["data"].dt.date <= fim)
-       & df["servico"].isin(serv) & df["mecanico"].isin(mec)]
+f = df[(df["data_atendimento"].dt.date >= ini) &
+       (df["data_atendimento"].dt.date <= fim) &
+       df["servico"].isin(serv) & df["mecanico"].isin(mec)]
 
 k = kpis(f)
 a, b, c, d = st.columns(4)
@@ -52,7 +54,10 @@ with col_b:
     st.plotly_chart(px.bar(rm, x="mecanico", y="receita"),
                     use_container_width=True)
 
-st.subheader("Insights")
+st.subheader("⚠️ Qualidade / regras de negócio")
+mn = margens_negativas(df)
+st.write(f"- Margens negativas (venda abaixo do custo): **{len(mn)}** atendimentos")
+st.dataframe(mn, use_container_width=True)
 r = retencao(f)
 st.write(f"- Concentração top 20 clientes: **{concentracao_receita(f)}%**")
 st.write(f"- Taxa de retorno: **{r['taxa_retorno_%']}%** "
