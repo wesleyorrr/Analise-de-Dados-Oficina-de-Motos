@@ -1,0 +1,14 @@
+﻿Tabela;Coluna;Descrição;Papel
+FatoAtendimento;AtendimentoID;Identificador único do atendimento;Chave
+FatoAtendimento;DataKey;Data no formato AAAAMMDD;FK DimData
+FatoAtendimento;ClienteID;Identificador do cliente;FK DimCliente
+FatoAtendimento;MotoPlaca;Identificador fictício da moto;FK DimMoto
+FatoAtendimento;Servico;Serviço realizado;FK DimServico
+FatoAtendimento;Mecanico;Responsável pelo serviço;FK DimMecanico
+FatoAtendimento;FormaPagamento;Meio de pagamento;FK DimPagamento
+FatoAtendimento;CustoPecas;Custo agregado das peças;Medida aditiva
+FatoAtendimento;CustoMaoObra;Custo estimado da mão de obra;Medida aditiva
+FatoAtendimento;CustoTotal;Custo total do atendimento;Medida aditiva
+FatoAtendimento;ValorCobrado;Valor cobrado;Medida aditiva
+FatoAtendimento;LucroBruto;Receita menos custo total;Medida aditiva
+PonteAtendimentoPeca;Peca;Peça utilizada no atendimento;Item

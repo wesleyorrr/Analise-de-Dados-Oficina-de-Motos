@@ -1,0 +1,52 @@
+-- Cole cada bloco como uma medida na tabela Medidas
+Atendimentos = DISTINCTCOUNT(FatoAtendimento[AtendimentoID])
+
+Atendimentos Concluidos =
+CALCULATE([Atendimentos], FatoAtendimento[StatusAtendimento] = "Concluído")
+
+Atendimentos Cancelados =
+CALCULATE([Atendimentos], FatoAtendimento[StatusAtendimento] = "Cancelado")
+
+Faturamento =
+CALCULATE(SUM(FatoAtendimento[ValorCobrado]), FatoAtendimento[StatusAtendimento] = "Concluído")
+
+Custo de Pecas =
+CALCULATE(SUM(FatoAtendimento[CustoPecas]), FatoAtendimento[StatusAtendimento] = "Concluído")
+
+Custo de Mao de Obra =
+CALCULATE(SUM(FatoAtendimento[CustoMaoObra]), FatoAtendimento[StatusAtendimento] = "Concluído")
+
+Custo Total =
+CALCULATE(SUM(FatoAtendimento[CustoTotal]), FatoAtendimento[StatusAtendimento] = "Concluído")
+
+Lucro Bruto = [Faturamento] - [Custo Total]
+
+Margem Bruta % = DIVIDE([Lucro Bruto], [Faturamento])
+
+Ticket Medio = DIVIDE([Faturamento], [Atendimentos Concluidos])
+
+Taxa de Cancelamento % = DIVIDE([Atendimentos Cancelados], [Atendimentos])
+
+Clientes Atendidos =
+CALCULATE(DISTINCTCOUNT(FatoAtendimento[ClienteID]), FatoAtendimento[StatusAtendimento] = "Concluído")
+
+Receita por Cliente = DIVIDE([Faturamento], [Clientes Atendidos])
+
+Faturamento Mes Anterior =
+CALCULATE([Faturamento], DATEADD(DimData[Data], -1, MONTH))
+
+Variacao Faturamento MoM % =
+DIVIDE([Faturamento] - [Faturamento Mes Anterior], [Faturamento Mes Anterior])
+
+Faturamento Ano Anterior =
+CALCULATE([Faturamento], SAMEPERIODLASTYEAR(DimData[Data]))
+
+Variacao Faturamento YoY % =
+DIVIDE([Faturamento] - [Faturamento Ano Anterior], [Faturamento Ano Anterior])
+
+Participacao no Faturamento % =
+DIVIDE([Faturamento], CALCULATE([Faturamento], ALL(DimServico[Servico])))
+
+Pecas Distintas Utilizadas = DISTINCTCOUNT(PonteAtendimentoPeca[Peca])
+
+Quantidade de Itens de Peca = COUNTROWS(PonteAtendimentoPeca)

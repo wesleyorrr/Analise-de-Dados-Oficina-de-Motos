@@ -1,0 +1,241 @@
+﻿AtendimentoID;DataKey;ClienteID;MotoPlaca;Servico;Mecanico;FormaPagamento;StatusAtendimento;CustoPecas;CustoMaoObra;CustoTotal;ValorCobrado;LucroBruto;MotoID
+ATD0059;20240102;CLI007;SIM9998;Sistema elétrico;Rafael Souza;Cartão de crédito;Concluído;77,11;40,52;117,63;216,0;98,37;MOTO001
+ATD0107;20240106;CLI025;SIM4893;Troca de bateria;Marcos Silva;Cartão de débito;Concluído;91,75;42,75;134,5;144,0;9,5;MOTO002
+ATD0044;20240113;CLI020;SIM9817;Suspensão;André Costa;Dinheiro;Concluído;87,28;76,11;163,39;242,0;78,61;MOTO003
+ATD0110;20240117;CLI012;SIM6546;Troca de pneu;André Costa;Cartão de crédito;Concluído;38,61;30,52;69,13;108,0;38,87;MOTO004
+ATD0092;20240122;CLI014;SIM7560;Embreagem;Marcos Silva;Transferência;Concluído;92,68;53,31;145,99;200,0;54,01;MOTO005
+ATD0150;20240124;CLI015;SIM3541;Embreagem;Pedro Henrique;Cartão de débito;Concluído;98,37;56,37;154,74;220,0;65,26;MOTO006
+ATD0002;20240128;CLI011;SIM3547;Alinhamento;Rafael Souza;Cartão de crédito;Concluído;23,42;29,15;52,57;120,0;67,43;MOTO007
+ATD0067;20240130;CLI006;SIM7267;Troca de óleo;Pedro Henrique;Transferência;Concluído;29,55;16,74;46,29;72,0;25,71;MOTO008
+ATD0205;20240131;CLI015;SIM6900;Revisão geral;André Costa;Pix;Concluído;97,35;51,96;149,31;275,0;125,69;MOTO009
+ATD0187;20240201;CLI019;SIM9115;Freios;Leandro Alves;Transferência;Concluído;51,57;30,59;82,16;140,0;57,84;MOTO010
+ATD0006;20240202;CLI013;SIM8517;Freios;Rafael Souza;Cartão de crédito;Concluído;56,28;32,27;88,55;154,0;65,45;MOTO011
+ATD0152;20240219;CLI010;SIM6224;Revisão geral;Leandro Alves;Transferência;Concluído;82,99;47,88;130,87;225,0;94,13;MOTO012
+ATD0070;20240220;CLI021;SIM5106;Troca de bateria;Marcos Silva;Cartão de crédito;Concluído;133,08;53,93;187,01;176,0;-11,01;MOTO013
+ATD0051;20240222;CLI005;SIM5978;Revisão geral;Pedro Henrique;Pix;Concluído;92,4;52,02;144,42;275,0;130,58;MOTO014
+ATD0015;20240225;CLI018;SIM3296;Sistema elétrico;Pedro Henrique;Dinheiro;Concluído;50,79;45,68;96,47;162,0;65,53;MOTO015
+ATD0200;20240225;CLI012;SIM6185;Freios;André Costa;Cartão de crédito;Concluído;54,92;27,41;82,33;140,0;57,67;MOTO016
+ATD0147;20240226;CLI009;SIM1049;Troca de pneu;Leandro Alves;Cartão de crédito;Concluído;52,63;37,29;89,92;144,0;54,08;MOTO017
+ATD0115;20240228;CLI002;SIM2101;Troca de óleo;Rafael Souza;Cartão de crédito;Concluído;36,92;25,71;62,63;88,0;25,37;MOTO018
+ATD0018;20240229;CLI002;SIM2312;Alinhamento;Marcos Silva;Cartão de crédito;Concluído;20,84;26,87;47,71;120,0;72,29;MOTO019
+ATD0236;20240303;CLI010;SIM7468;Suspensão;Leandro Alves;Pix;Concluído;105,36;67,31;172,67;264,0;91,33;MOTO020
+ATD0041;20240311;CLI005;SIM2874;Freios;Pedro Henrique;Transferência;Concluído;53,28;39,43;92,71;126,0;33,29;MOTO021
+ATD0004;20240312;CLI021;SIM6977;Troca de óleo;Rafael Souza;Cartão de crédito;Concluído;37,87;25,43;63,3;80,0;16,7;MOTO022
+ATD0055;20240314;CLI023;SIM7594;Troca de óleo;Leandro Alves;Cartão de débito;Concluído;36,0;23,63;59,63;80,0;20,37;MOTO023
+ATD0118;20240316;CLI029;SIM3580;Troca de pneu;Rafael Souza;Cartão de crédito;Concluído;56,88;38,74;95,62;132,0;36,38;MOTO024
+ATD0217;20240317;CLI015;SIM3752;Troca de óleo;André Costa;Transferência;Concluído;28,64;19,47;48,11;72,0;23,89;MOTO025
+ATD0096;20240319;CLI030;SIM4084;Sistema elétrico;Leandro Alves;Cartão de débito;Concluído;60,52;40,66;101,18;162,0;60,82;MOTO026
+ATD0036;20240320;CLI008;SIM3503;Freios;Marcos Silva;Cartão de crédito;Concluído;51,23;31,47;82,7;140,0;57,3;MOTO027
+ATD0137;20240321;CLI004;SIM4920;Troca de pneu;Marcos Silva;Cartão de crédito;Concluído;51,82;37,57;89,39;132,0;42,61;MOTO028
+ATD0114;20240322;CLI002;SIM6776;Revisão geral;André Costa;Transferência;Concluído;89,49;66,09;155,58;250,0;94,42;MOTO029
+ATD0106;20240324;CLI010;SIM8740;Troca de pneu;André Costa;Cartão de crédito;Concluído;38,3;20,94;59,24;108,0;48,76;MOTO030
+ATD0100;20240327;CLI017;SIM1298;Revisão geral;Rafael Souza;Cartão de débito;Concluído;109,0;62,15;171,15;275,0;103,85;MOTO031
+ATD0212;20240327;CLI022;SIM4879;Alinhamento;Rafael Souza;Cartão de débito;Concluído;21,36;35,38;56,74;120,0;63,26;MOTO032
+ATD0180;20240328;CLI004;SIM8412;Troca de óleo;Marcos Silva;Cartão de débito;Concluído;33,41;18,24;51,65;80,0;28,35;MOTO033
+ATD0232;20240413;CLI004;SIM7437;Revisão geral;Leandro Alves;Transferência;Concluído;92,41;64,39;156,8;250,0;93,2;MOTO034
+ATD0081;20240420;CLI009;SIM9984;Troca de corrente;André Costa;Cartão de débito;Cancelado;67,15;31,57;98,72;165,0;66,28;MOTO035
+ATD0151;20240425;CLI004;SIM1550;Troca de óleo;Leandro Alves;Dinheiro;Concluído;39,83;27,37;67,2;88,0;20,8;MOTO036
+ATD0117;20240426;CLI007;SIM5678;Troca de óleo;Pedro Henrique;Dinheiro;Concluído;34,99;18,73;53,72;80,0;26,28;MOTO037
+ATD0188;20240426;CLI024;SIM5055;Revisão geral;Marcos Silva;Cartão de débito;Concluído;125,06;69,41;194,47;300,0;105,53;MOTO038
+ATD0181;20240427;CLI011;SIM7985;Troca de óleo;Pedro Henrique;Dinheiro;Concluído;36,55;21,98;58,53;80,0;21,47;MOTO039
+ATD0234;20240428;CLI012;SIM7249;Revisão geral;Pedro Henrique;Cartão de débito;Concluído;103,59;83,95;187,54;275,0;87,46;MOTO040
+ATD0119;20240504;CLI020;SIM2412;Embreagem;Rafael Souza;Pix;Concluído;78,29;49,83;128,12;200,0;71,88;MOTO041
+ATD0077;20240505;CLI008;SIM4362;Embreagem;Leandro Alves;Pix;Concluído;82,05;46,13;128,18;220,0;91,82;MOTO042
+ATD0030;20240507;CLI014;SIM7211;Freios;Leandro Alves;Cartão de crédito;Concluído;55,12;38,27;93,39;140,0;46,61;MOTO043
+ATD0191;20240509;CLI019;SIM5402;Sistema elétrico;André Costa;Dinheiro;Concluído;60,12;50,33;110,45;180,0;69,55;MOTO044
+ATD0014;20240515;CLI004;SIM8062;Freios;André Costa;Cartão de débito;Concluído;67,51;35,96;103,47;168,0;64,53;MOTO045
+ATD0141;20240517;CLI001;SIM6523;Suspensão;Leandro Alves;Cartão de débito;Concluído;92,25;70,96;163,21;242,0;78,79;MOTO046
+ATD0062;20240519;CLI024;SIM9022;Suspensão;André Costa;Cartão de crédito;Concluído;97,36;65,92;163,28;220,0;56,72;MOTO047
+ATD0104;20240521;CLI003;SIM3626;Suspensão;André Costa;Cartão de débito;Concluído;84,43;59,87;144,3;198,0;53,7;MOTO048
+ATD0228;20240524;CLI022;SIM6500;Revisão geral;Marcos Silva;Dinheiro;Concluído;78,78;71,44;150,22;225,0;74,78;MOTO049
+ATD0087;20240526;CLI014;SIM6585;Alinhamento;Rafael Souza;Cartão de crédito;Concluído;19,16;31,21;50,37;110,0;59,63;MOTO050
+ATD0094;20240529;CLI022;SIM6295;Revisão geral;Pedro Henrique;Cartão de débito;Concluído;97,92;71,61;169,53;250,0;80,47;MOTO051
+ATD0105;20240530;CLI002;SIM9224;Suspensão;Pedro Henrique;Cartão de débito;Concluído;91,85;41,79;133,64;198,0;64,36;MOTO052
+ATD0097;20240603;CLI008;SIM8172;Embreagem;Leandro Alves;Dinheiro;Concluído;82,38;67,29;149,67;220,0;70,33;MOTO053
+ATD0061;20240606;CLI018;SIM7284;Troca de corrente;Leandro Alves;Cartão de crédito;Concluído;70,19;32,74;102,93;150,0;47,07;MOTO054
+ATD0233;20240606;CLI001;SIM3798;Troca de óleo;Marcos Silva;Cartão de débito;Concluído;30,82;15,93;46,75;72,0;25,25;MOTO055
+ATD0203;20240608;CLI002;SIM2412;Troca de corrente;Marcos Silva;Dinheiro;Concluído;79,0;47,33;126,33;165,0;38,67;MOTO056
+ATD0098;20240611;CLI004;SIM7333;Troca de pneu;Rafael Souza;Cartão de débito;Concluído;43,48;34,61;78,09;120,0;41,91;MOTO057
+ATD0058;20240613;CLI009;SIM2899;Revisão geral;Leandro Alves;Dinheiro;Concluído;97,86;85,89;183,75;275,0;91,25;MOTO058
+ATD0206;20240619;CLI028;SIM1201;Troca de pneu;Marcos Silva;Cartão de crédito;Concluído;48,69;36,62;85,31;120,0;34,69;MOTO059
+ATD0032;20240622;CLI010;SIM4262;Sistema elétrico;Marcos Silva;Cartão de crédito;Concluído;65,3;48,35;113,65;180,0;66,35;MOTO060
+ATD0172;20240622;CLI014;SIM7899;Sistema elétrico;André Costa;Cartão de débito;Concluído;57,96;39,99;97,95;180,0;82,05;MOTO061
+ATD0231;20240623;CLI014;SIM3703;Troca de bateria;André Costa;Transferência;Concluído;117,66;41,05;158,71;160,0;1,29;MOTO062
+ATD0057;20240628;CLI016;SIM7690;Troca de corrente;Rafael Souza;Cartão de débito;Concluído;86,61;33,89;120,5;165,0;44,5;MOTO063
+ATD0102;20240704;CLI015;SIM5668;Suspensão;Pedro Henrique;Dinheiro;Concluído;118,01;53,64;171,65;264,0;92,35;MOTO064
+ATD0049;20240708;CLI010;SIM6912;Troca de óleo;Rafael Souza;Cartão de crédito;Concluído;35,92;23,1;59,02;88,0;28,98;MOTO065
+ATD0140;20240709;CLI010;SIM9901;Troca de bateria;André Costa;Transferência;Concluído;122,43;29,01;151,44;160,0;8,56;MOTO066
+ATD0142;20240716;CLI005;SIM6301;Troca de óleo;Marcos Silva;Cartão de crédito;Concluído;42,28;22,19;64,47;88,0;23,53;MOTO067
+ATD0053;20240731;CLI001;SIM8381;Alinhamento;André Costa;Transferência;Concluído;20,96;20,2;41,16;100,0;58,84;MOTO068
+ATD0012;20240804;CLI008;SIM2049;Troca de bateria;Marcos Silva;Cartão de débito;Concluído;117,03;37,74;154,77;160,0;5,23;MOTO069
+ATD0017;20240806;CLI023;SIM8973;Suspensão;Pedro Henrique;Cartão de crédito;Concluído;72,85;35,7;108,55;198,0;89,45;MOTO070
+ATD0101;20240807;CLI022;SIM3147;Troca de pneu;André Costa;Transferência;Concluído;44,93;42,24;87,17;132,0;44,83;MOTO071
+ATD0078;20240809;CLI018;SIM3858;Suspensão;Marcos Silva;Pix;Concluído;85,37;44,14;129,51;220,0;90,49;MOTO072
+ATD0034;20240812;CLI022;SIM6198;Troca de óleo;Leandro Alves;Dinheiro;Concluído;41,55;24,77;66,32;96,0;29,68;MOTO073
+ATD0222;20240812;CLI026;SIM6878;Alinhamento;Marcos Silva;Transferência;Concluído;21,04;32,72;53,76;110,0;56,24;MOTO074
+ATD0027;20240815;CLI013;SIM5564;Troca de óleo;Rafael Souza;Pix;Concluído;36,76;25,95;62,71;88,0;25,29;MOTO075
+ATD0122;20240818;CLI020;SIM2530;Troca de pneu;Pedro Henrique;Transferência;Concluído;60,4;42,97;103,37;144,0;40,63;MOTO076
+ATD0013;20240823;CLI003;SIM4899;Alinhamento;André Costa;Cartão de débito;Concluído;15,68;24,15;39,83;90,0;50,17;MOTO077
+ATD0054;20240825;CLI004;SIM4683;Revisão geral;Rafael Souza;Cartão de crédito;Concluído;100,79;60,89;161,68;250,0;88,32;MOTO078
+ATD0143;20240829;CLI002;SIM2936;Troca de pneu;Rafael Souza;Dinheiro;Concluído;51,13;26,67;77,8;120,0;42,2;MOTO079
+ATD0026;20240830;CLI006;SIM2771;Suspensão;Marcos Silva;Dinheiro;Concluído;100,3;40,36;140,66;220,0;79,34;MOTO080
+ATD0211;20240831;CLI029;SIM9515;Troca de pneu;Rafael Souza;Dinheiro;Concluído;46,24;21,59;67,83;108,0;40,17;MOTO081
+ATD0210;20240908;CLI028;SIM6038;Troca de óleo;Pedro Henrique;Pix;Concluído;33,0;22,51;55,51;88,0;32,49;MOTO082
+ATD0219;20240908;CLI014;SIM9614;Sistema elétrico;Leandro Alves;Cartão de crédito;Concluído;69,61;50,91;120,52;198,0;77,48;MOTO083
+ATD0178;20240911;CLI026;SIM2735;Sistema elétrico;Marcos Silva;Pix;Concluído;58,49;47,84;106,33;180,0;73,67;MOTO084
+ATD0199;20240911;CLI017;SIM9348;Alinhamento;André Costa;Cartão de crédito;Concluído;25,59;26,39;51,98;120,0;68,02;MOTO085
+ATD0016;20240912;CLI003;SIM4872;Troca de bateria;André Costa;Cartão de crédito;Concluído;97,31;43,28;140,59;144,0;3,41;MOTO086
+ATD0229;20240912;CLI006;SIM7783;Sistema elétrico;André Costa;Dinheiro;Concluído;60,25;35,12;95,37;180,0;84,63;MOTO087
+ATD0042;20240919;CLI030;SIM7149;Freios;Pedro Henrique;Dinheiro;Concluído;56,75;44,09;100,84;140,0;39,16;MOTO088
+ATD0235;20240926;CLI022;SIM9871;Troca de pneu;Leandro Alves;Dinheiro;Concluído;41,3;26,11;67,41;120,0;52,59;MOTO089
+ATD0023;20240927;CLI002;SIM6464;Troca de corrente;Rafael Souza;Cartão de crédito;Concluído;78,51;44,77;123,28;150,0;26,72;MOTO090
+ATD0021;20240928;CLI027;SIM5956;Troca de óleo;Leandro Alves;Transferência;Concluído;39,0;24,25;63,25;80,0;16,75;MOTO091
+ATD0126;20240930;CLI027;SIM6123;Troca de pneu;Pedro Henrique;Cartão de crédito;Concluído;39,56;26,48;66,04;120,0;53,96;MOTO092
+ATD0072;20241006;CLI003;SIM4696;Suspensão;Leandro Alves;Dinheiro;Concluído;101,18;68,68;169,86;220,0;50,14;MOTO093
+ATD0089;20241006;CLI002;SIM7475;Revisão geral;Marcos Silva;Transferência;Concluído;100,79;72,06;172,85;300,0;127,15;MOTO094
+ATD0163;20241008;CLI017;SIM4948;Troca de corrente;Leandro Alves;Cartão de crédito;Concluído;59,86;44,08;103,94;150,0;46,06;MOTO095
+ATD0076;20241013;CLI018;SIM6876;Troca de óleo;André Costa;Pix;Concluído;32,03;19,38;51,41;80,0;28,59;MOTO096
+ATD0221;20241014;CLI022;SIM5366;Troca de óleo;Marcos Silva;Transferência;Concluído;38,84;25,29;64,13;88,0;23,87;MOTO097
+ATD0158;20241016;CLI026;SIM8692;Troca de pneu;Pedro Henrique;Cartão de débito;Concluído;56,41;32,14;88,55;144,0;55,45;MOTO098
+ATD0139;20241021;CLI014;SIM3880;Revisão geral;André Costa;Pix;Concluído;95,96;43,32;139,28;225,0;85,72;MOTO099
+ATD0227;20241028;CLI020;SIM4619;Troca de óleo;Marcos Silva;Transferência;Concluído;35,74;22,52;58,26;72,0;13,74;MOTO100
+ATD0197;20241102;CLI015;SIM4490;Troca de óleo;André Costa;Cartão de crédito;Concluído;36,49;21,98;58,47;80,0;21,53;MOTO101
+ATD0155;20241103;CLI008;SIM4331;Suspensão;Marcos Silva;Cartão de débito;Concluído;98,26;67,77;166,03;220,0;53,97;MOTO102
+ATD0090;20241104;CLI006;SIM7229;Troca de bateria;Pedro Henrique;Transferência;Concluído;118,72;35,28;154,0;160,0;6,0;MOTO103
+ATD0069;20241105;CLI001;SIM7484;Troca de óleo;Marcos Silva;Cartão de débito;Concluído;42,58;17,15;59,73;88,0;28,27;MOTO104
+ATD0103;20241112;CLI017;SIM7859;Embreagem;Pedro Henrique;Cartão de crédito;Concluído;104,83;45,58;150,41;220,0;69,59;MOTO105
+ATD0093;20241113;CLI029;SIM6724;Freios;Pedro Henrique;Cartão de débito;Concluído;52,25;28,5;80,75;140,0;59,25;MOTO106
+ATD0020;20241117;CLI015;SIM2638;Revisão geral;Leandro Alves;Pix;Concluído;92,93;74,35;167,28;275,0;107,72;MOTO107
+ATD0170;20241120;CLI003;SIM8061;Troca de pneu;Leandro Alves;Dinheiro;Concluído;34,49;24,1;58,59;108,0;49,41;MOTO108
+ATD0153;20241124;CLI021;SIM7999;Revisão geral;André Costa;Transferência;Concluído;108,84;63,24;172,08;250,0;77,92;MOTO109
+ATD0088;20241128;CLI009;SIM7947;Freios;Leandro Alves;Dinheiro;Concluído;67,91;51,02;118,93;168,0;49,07;MOTO110
+ATD0215;20241201;CLI001;SIM8408;Troca de óleo;Leandro Alves;Transferência;Concluído;39,92;18,84;58,76;80,0;21,24;MOTO111
+ATD0174;20241203;CLI016;SIM3910;Troca de pneu;Rafael Souza;Dinheiro;Concluído;54,18;39,64;93,82;132,0;38,18;MOTO112
+ATD0037;20241204;CLI016;SIM6763;Troca de corrente;André Costa;Cartão de débito;Concluído;66,89;48,94;115,83;165,0;49,17;MOTO113
+ATD0157;20241206;CLI020;SIM4350;Revisão geral;Pedro Henrique;Dinheiro;Concluído;78,11;46,49;124,6;225,0;100,4;MOTO114
+ATD0154;20241218;CLI013;SIM9813;Troca de bateria;Pedro Henrique;Dinheiro;Concluído;131,37;39,53;170,9;176,0;5,1;MOTO115
+ATD0063;20241219;CLI002;SIM8749;Revisão geral;André Costa;Dinheiro;Cancelado;109,8;93,18;202,98;300,0;97,02;MOTO116
+ATD0168;20241220;CLI021;SIM8381;Troca de óleo;Pedro Henrique;Dinheiro;Concluído;35,41;16,78;52,19;88,0;35,81;MOTO117
+ATD0189;20241222;CLI020;SIM4385;Suspensão;Marcos Silva;Cartão de crédito;Concluído;79,52;63,19;142,71;198,0;55,29;MOTO118
+ATD0085;20241226;CLI025;SIM4705;Troca de óleo;Leandro Alves;Dinheiro;Concluído;38,38;26,11;64,49;96,0;31,51;MOTO119
+ATD0223;20241226;CLI002;SIM1920;Embreagem;Leandro Alves;Cartão de crédito;Concluído;91,05;75,07;166,12;240,0;73,88;MOTO120
+ATD0164;20241228;CLI008;SIM2320;Revisão geral;Marcos Silva;Pix;Concluído;91,3;86,43;177,73;275,0;97,27;MOTO121
+ATD0046;20241229;CLI003;SIM7658;Freios;Leandro Alves;Dinheiro;Concluído;51,36;36,88;88,24;140,0;51,76;MOTO122
+ATD0079;20250101;CLI017;SIM2041;Freios;André Costa;Dinheiro;Concluído;56,47;25,51;81,98;140,0;58,02;MOTO123
+ATD0173;20250104;CLI010;SIM7483;Revisão geral;Leandro Alves;Cartão de débito;Concluído;101,3;62,35;163,65;250,0;86,35;MOTO124
+ATD0025;20250108;CLI025;SIM7658;Troca de bateria;Pedro Henrique;Transferência;Concluído;110,85;30,16;141,01;144,0;2,99;MOTO125
+ATD0130;20250109;CLI023;SIM8761;Freios;André Costa;Transferência;Concluído;56,69;33,07;89,76;140,0;50,24;MOTO126
+ATD0156;20250114;CLI007;SIM4555;Troca de óleo;Pedro Henrique;Dinheiro;Concluído;30,29;18,62;48,91;80,0;31,09;MOTO127
+ATD0195;20250115;CLI007;SIM2276;Sistema elétrico;Leandro Alves;Cartão de crédito;Concluído;56,26;48,17;104,43;180,0;75,57;MOTO128
+ATD0084;20250116;CLI012;SIM7929;Suspensão;Rafael Souza;Pix;Concluído;93,74;82,88;176,62;264,0;87,38;MOTO129
+ATD0010;20250117;CLI004;SIM6947;Freios;Pedro Henrique;Cartão de débito;Concluído;74,98;51,94;126,92;168,0;41,08;MOTO130
+ATD0169;20250119;CLI003;SIM3526;Troca de pneu;Pedro Henrique;Dinheiro;Concluído;56,6;27,65;84,25;144,0;59,75;MOTO131
+ATD0230;20250119;CLI010;SIM6221;Troca de óleo;Marcos Silva;Cartão de débito;Concluído;41,83;22,96;64,79;88,0;23,21;MOTO132
+ATD0165;20250121;CLI019;SIM2562;Alinhamento;Marcos Silva;Transferência;Concluído;18,74;25,06;43,8;90,0;46,2;MOTO133
+ATD0177;20250121;CLI023;SIM9796;Troca de óleo;Marcos Silva;Transferência;Concluído;41,74;22,67;64,41;96,0;31,59;MOTO134
+ATD0040;20250123;CLI016;SIM9837;Revisão geral;Rafael Souza;Pix;Concluído;99,07;78,81;177,88;275,0;97,12;MOTO135
+ATD0003;20250124;CLI003;SIM5803;Troca de óleo;Rafael Souza;Transferência;Concluído;36,09;23,44;59,53;80,0;20,47;MOTO136
+ATD0133;20250124;CLI011;SIM3481;Troca de óleo;Pedro Henrique;Dinheiro;Concluído;30,08;25,02;55,1;80,0;24,9;MOTO137
+ATD0149;20250126;CLI018;SIM9664;Troca de pneu;Pedro Henrique;Cartão de crédito;Concluído;47,65;36,38;84,03;132,0;47,97;MOTO138
+ATD0220;20250126;CLI006;SIM6224;Freios;Pedro Henrique;Transferência;Concluído;54,66;40,52;95,18;140,0;44,82;MOTO139
+ATD0207;20250127;CLI011;SIM7819;Troca de bateria;Rafael Souza;Cartão de débito;Concluído;124,23;48,01;172,24;160,0;-12,24;MOTO140
+ATD0113;20250130;CLI003;SIM3956;Troca de pneu;Rafael Souza;Transferência;Concluído;44,95;29,96;74,91;120,0;45,09;MOTO141
+ATD0213;20250206;CLI004;SIM2731;Sistema elétrico;André Costa;Cartão de crédito;Concluído;61,45;39,25;100,7;180,0;79,3;MOTO142
+ATD0073;20250208;CLI022;SIM8724;Troca de óleo;Leandro Alves;Pix;Concluído;37,26;22,23;59,49;96,0;36,51;MOTO143
+ATD0218;20250208;CLI015;SIM3435;Troca de corrente;Leandro Alves;Pix;Concluído;81,23;33,69;114,92;165,0;50,08;MOTO144
+ATD0167;20250211;CLI025;SIM3292;Troca de bateria;Leandro Alves;Pix;Concluído;98,86;34,19;133,05;160,0;26,95;MOTO145
+ATD0083;20250212;CLI003;SIM2398;Troca de pneu;André Costa;Pix;Concluído;38,22;24,17;62,39;108,0;45,61;MOTO146
+ATD0031;20250219;CLI015;SIM4501;Alinhamento;André Costa;Transferência;Concluído;16,94;18,85;35,79;90,0;54,21;MOTO147
+ATD0214;20250220;CLI006;SIM5984;Troca de óleo;Marcos Silva;Transferência;Concluído;39,88;16,73;56,61;80,0;23,39;MOTO148
+ATD0171;20250221;CLI014;SIM2387;Troca de óleo;Pedro Henrique;Transferência;Concluído;30,12;13,9;44,02;72,0;27,98;MOTO149
+ATD0240;20250224;CLI002;SIM6431;Revisão geral;Marcos Silva;Cartão de crédito;Concluído;106,76;67,71;174,47;275,0;100,53;MOTO150
+ATD0159;20250227;CLI007;SIM4768;Troca de óleo;Leandro Alves;Dinheiro;Concluído;37,53;14,58;52,11;80,0;27,89;MOTO151
+ATD0052;20250302;CLI010;SIM1986;Alinhamento;Marcos Silva;Transferência;Concluído;22,02;30,38;52,4;120,0;67,6;MOTO152
+ATD0109;20250302;CLI028;SIM1713;Troca de óleo;Rafael Souza;Dinheiro;Concluído;31,72;16,59;48,31;72,0;23,69;MOTO153
+ATD0132;20250302;CLI019;SIM3793;Alinhamento;Leandro Alves;Transferência;Concluído;18,52;19,55;38,07;90,0;51,93;MOTO154
+ATD0185;20250304;CLI016;SIM3298;Alinhamento;Rafael Souza;Cartão de crédito;Concluído;23,16;24,72;47,88;120,0;72,12;MOTO155
+ATD0038;20250305;CLI016;SIM7371;Troca de corrente;André Costa;Cartão de débito;Concluído;91,56;55,02;146,58;180,0;33,42;MOTO156
+ATD0108;20250305;CLI010;SIM1025;Sistema elétrico;Rafael Souza;Transferência;Concluído;77,0;42,23;119,23;216,0;96,77;MOTO157
+ATD0148;20250309;CLI014;SIM3218;Troca de pneu;Rafael Souza;Dinheiro;Cancelado;41,0;20,35;61,35;108,0;46,65;MOTO158
+ATD0048;20250311;CLI024;SIM6169;Embreagem;Leandro Alves;Pix;Concluído;96,82;66,82;163,64;240,0;76,36;MOTO159
+ATD0009;20250321;CLI028;SIM5889;Troca de óleo;Leandro Alves;Transferência;Concluído;35,79;21,79;57,58;72,0;14,42;MOTO160
+ATD0056;20250324;CLI008;SIM1339;Troca de óleo;Leandro Alves;Cartão de débito;Concluído;35,18;20,36;55,54;72,0;16,46;MOTO161
+ATD0024;20250328;CLI019;SIM3426;Alinhamento;Pedro Henrique;Dinheiro;Concluído;22,4;21,52;43,92;110,0;66,08;MOTO162
+ATD0198;20250329;CLI011;SIM3290;Suspensão;Rafael Souza;Cartão de crédito;Concluído;90,64;39,52;130,16;198,0;67,84;MOTO163
+ATD0194;20250415;CLI006;SIM5489;Troca de óleo;Rafael Souza;Pix;Concluído;34,38;14,41;48,79;80,0;31,21;MOTO164
+ATD0216;20250418;CLI012;SIM2376;Troca de óleo;Leandro Alves;Transferência;Concluído;31,03;15,09;46,12;80,0;33,88;MOTO165
+ATD0125;20250420;CLI017;SIM2739;Troca de óleo;Pedro Henrique;Cartão de débito;Concluído;37,51;28,86;66,37;96,0;29,63;MOTO166
+ATD0039;20250423;CLI021;SIM3223;Troca de bateria;Pedro Henrique;Dinheiro;Concluído;133,35;58,94;192,29;192,0;-0,29;MOTO167
+ATD0095;20250425;CLI015;SIM1616;Troca de pneu;Rafael Souza;Pix;Concluído;49,0;31,54;80,54;120,0;39,46;MOTO168
+ATD0033;20250501;CLI013;SIM3417;Alinhamento;Marcos Silva;Pix;Concluído;17,76;27,37;45,13;90,0;44,87;MOTO169
+ATD0047;20250502;CLI010;SIM7046;Sistema elétrico;Leandro Alves;Dinheiro;Concluído;70,39;36,12;106,51;198,0;91,49;MOTO170
+ATD0111;20250505;CLI026;SIM1686;Sistema elétrico;Rafael Souza;Cartão de débito;Concluído;56,48;51,96;108,44;180,0;71,56;MOTO171
+ATD0120;20250505;CLI015;SIM9476;Troca de corrente;Pedro Henrique;Cartão de débito;Concluído;84,47;31,4;115,87;165,0;49,13;MOTO172
+ATD0060;20250511;CLI003;SIM2858;Troca de óleo;Marcos Silva;Dinheiro;Concluído;45,77;26,82;72,59;96,0;23,41;MOTO173
+ATD0226;20250513;CLI019;SIM3872;Sistema elétrico;Rafael Souza;Dinheiro;Concluído;69,04;46,56;115,6;180,0;64,4;MOTO174
+ATD0066;20250514;CLI004;SIM2646;Suspensão;Pedro Henrique;Dinheiro;Concluído;83,85;42,15;126,0;198,0;72,0;MOTO175
+ATD0160;20250526;CLI006;SIM9954;Alinhamento;Pedro Henrique;Dinheiro;Concluído;18,54;29,5;48,04;100,0;51,96;MOTO176
+ATD0144;20250529;CLI005;SIM3509;Troca de bateria;Leandro Alves;Dinheiro;Concluído;116,28;43,11;159,39;160,0;0,61;MOTO177
+ATD0035;20250531;CLI025;SIM9540;Troca de pneu;Pedro Henrique;Dinheiro;Concluído;53,12;29,13;82,25;144,0;61,75;MOTO178
+ATD0162;20250601;CLI018;SIM7739;Troca de pneu;Marcos Silva;Pix;Concluído;41,93;29,52;71,45;108,0;36,55;MOTO179
+ATD0028;20250605;CLI020;SIM6663;Troca de pneu;André Costa;Cartão de débito;Concluído;51,26;26,48;77,74;144,0;66,26;MOTO180
+ATD0179;20250606;CLI012;SIM8909;Freios;Rafael Souza;Pix;Concluído;67,59;43,77;111,36;168,0;56,64;MOTO181
+ATD0029;20250607;CLI014;SIM6409;Troca de óleo;Rafael Souza;Transferência;Concluído;38,09;17,88;55,97;96,0;40,03;MOTO182
+ATD0080;20250609;CLI021;SIM1996;Alinhamento;André Costa;Dinheiro;Concluído;22,03;34,36;56,39;110,0;53,61;MOTO183
+ATD0127;20250611;CLI007;SIM6781;Troca de corrente;Marcos Silva;Pix;Concluído;69,94;28,89;98,83;150,0;51,17;MOTO184
+ATD0131;20250611;CLI016;SIM1272;Troca de óleo;Rafael Souza;Cartão de débito;Concluído;39,71;22,56;62,27;96,0;33,73;MOTO185
+ATD0237;20250613;CLI026;SIM3067;Freios;André Costa;Pix;Concluído;59,02;52,57;111,59;168,0;56,41;MOTO186
+ATD0225;20250622;CLI010;SIM3235;Suspensão;André Costa;Cartão de crédito;Concluído;77,93;61,75;139,68;198,0;58,32;MOTO187
+ATD0224;20250623;CLI002;SIM3420;Troca de corrente;Pedro Henrique;Transferência;Concluído;78,78;31,23;110,01;150,0;39,99;MOTO188
+ATD0082;20250627;CLI015;SIM4743;Revisão geral;Rafael Souza;Dinheiro;Concluído;117,61;58,17;175,78;300,0;124,22;MOTO189
+ATD0138;20250627;CLI014;SIM8793;Revisão geral;Pedro Henrique;Dinheiro;Concluído;82,25;59,47;141,72;250,0;108,28;MOTO190
+ATD0190;20250629;CLI025;SIM7743;Revisão geral;Rafael Souza;Pix;Concluído;102,66;95,12;197,78;300,0;102,22;MOTO191
+ATD0050;20250630;CLI019;SIM8690;Troca de óleo;André Costa;Dinheiro;Concluído;35,98;18,54;54,52;72,0;17,48;MOTO192
+ATD0193;20250701;CLI026;SIM1793;Troca de pneu;Marcos Silva;Pix;Concluído;54,32;32,9;87,22;132,0;44,78;MOTO193
+ATD0183;20250703;CLI019;SIM6700;Troca de óleo;André Costa;Cartão de débito;Concluído;31,82;15,68;47,5;80,0;32,5;MOTO194
+ATD0075;20250704;CLI021;SIM9017;Troca de óleo;André Costa;Transferência;Concluído;37,01;27,54;64,55;88,0;23,45;MOTO195
+ATD0161;20250709;CLI014;SIM4791;Embreagem;Pedro Henrique;Pix;Concluído;77,05;53,54;130,59;180,0;49,41;MOTO196
+ATD0112;20250710;CLI004;SIM7029;Troca de corrente;André Costa;Dinheiro;Concluído;67,79;27,91;95,7;135,0;39,3;MOTO197
+ATD0146;20250714;CLI022;SIM9008;Troca de bateria;Leandro Alves;Pix;Concluído;112,4;32,16;144,56;160,0;15,44;MOTO198
+ATD0145;20250716;CLI017;SIM6927;Troca de bateria;Leandro Alves;Pix;Concluído;143,96;56,75;200,71;192,0;-8,71;MOTO199
+ATD0176;20250717;CLI021;SIM4965;Troca de óleo;Pedro Henrique;Cartão de débito;Concluído;43,62;18,42;62,04;88,0;25,96;MOTO200
+ATD0121;20250718;CLI005;SIM3697;Sistema elétrico;Rafael Souza;Cartão de crédito;Concluído;70,22;35,65;105,87;180,0;74,13;MOTO201
+ATD0209;20250720;CLI012;SIM9083;Troca de pneu;Leandro Alves;Cartão de crédito;Concluído;40,96;31,07;72,03;120,0;47,97;MOTO202
+ATD0022;20250721;CLI010;SIM4450;Revisão geral;Pedro Henrique;Cartão de débito;Concluído;96,76;44,73;141,49;225,0;83,51;MOTO203
+ATD0136;20250727;CLI025;SIM3399;Troca de bateria;Marcos Silva;Cartão de débito;Concluído;103,0;41,65;144,65;160,0;15,35;MOTO204
+ATD0007;20250728;CLI003;SIM1771;Troca de corrente;Pedro Henrique;Pix;Concluído;82,2;47,11;129,31;180,0;50,69;MOTO205
+ATD0074;20250728;CLI002;SIM5986;Revisão geral;Marcos Silva;Dinheiro;Concluído;104,47;56,66;161,13;300,0;138,87;MOTO206
+ATD0011;20250803;CLI018;SIM5342;Troca de bateria;Leandro Alves;Transferência;Concluído;105,89;42,37;148,26;144,0;-4,26;MOTO207
+ATD0116;20250803;CLI017;SIM7521;Troca de óleo;Rafael Souza;Cartão de débito;Concluído;36,88;25,03;61,91;80,0;18,09;MOTO208
+ATD0166;20250803;CLI030;SIM6152;Troca de corrente;Pedro Henrique;Pix;Concluído;71,02;37,24;108,26;135,0;26,74;MOTO209
+ATD0201;20250805;CLI009;SIM1652;Troca de pneu;André Costa;Pix;Concluído;56,96;41,3;98,26;144,0;45,74;MOTO210
+ATD0129;20250806;CLI005;SIM7453;Alinhamento;Rafael Souza;Cartão de débito;Concluído;20,32;19,03;39,35;100,0;60,65;MOTO211
+ATD0208;20250808;CLI003;SIM8620;Troca de pneu;Rafael Souza;Cartão de débito;Concluído;56,81;26,98;83,79;144,0;60,21;MOTO212
+ATD0123;20250817;CLI002;SIM5336;Troca de óleo;Leandro Alves;Cartão de crédito;Concluído;44,78;25,41;70,19;96,0;25,81;MOTO213
+ATD0068;20250820;CLI015;SIM5901;Troca de óleo;Rafael Souza;Dinheiro;Concluído;40,09;21,5;61,59;88,0;26,41;MOTO214
+ATD0045;20250829;CLI011;SIM9098;Revisão geral;Pedro Henrique;Cartão de débito;Concluído;104,43;48,03;152,46;250,0;97,54;MOTO215
+ATD0128;20250903;CLI024;SIM7606;Troca de bateria;Marcos Silva;Cartão de débito;Concluído;113,22;31,88;145,1;176,0;30,9;MOTO216
+ATD0204;20250915;CLI006;SIM3079;Troca de óleo;Marcos Silva;Cartão de débito;Concluído;31,0;22,33;53,33;80,0;26,67;MOTO217
+ATD0134;20250918;CLI011;SIM8531;Troca de bateria;Rafael Souza;Transferência;Concluído;105,11;36,38;141,49;144,0;2,51;MOTO218
+ATD0186;20250926;CLI014;SIM8272;Troca de óleo;Pedro Henrique;Dinheiro;Concluído;39,74;19,83;59,57;80,0;20,43;MOTO219
+ATD0086;20250928;CLI023;SIM6062;Alinhamento;Rafael Souza;Cartão de débito;Concluído;20,59;37,21;57,8;120,0;62,2;MOTO220
+ATD0239;20250930;CLI019;SIM2654;Alinhamento;Leandro Alves;Cartão de débito;Concluído;19,44;22,1;41,54;110,0;68,46;MOTO221
+ATD0043;20251004;CLI018;SIM7071;Revisão geral;Leandro Alves;Pix;Concluído;104,98;66,01;170,99;250,0;79,01;MOTO222
+ATD0202;20251005;CLI003;SIM2294;Freios;Pedro Henrique;Transferência;Concluído;59,11;36,39;95,5;154,0;58,5;MOTO223
+ATD0182;20251006;CLI023;SIM4371;Troca de óleo;Marcos Silva;Cartão de débito;Concluído;37,29;24,92;62,21;88,0;25,79;MOTO224
+ATD0175;20251010;CLI030;SIM4273;Troca de corrente;Leandro Alves;Transferência;Concluído;91,11;40,61;131,72;180,0;48,28;MOTO225
+ATD0192;20251010;CLI028;SIM2526;Freios;Rafael Souza;Dinheiro;Concluído;48,06;35,91;83,97;126,0;42,03;MOTO226
+ATD0001;20251016;CLI002;SIM2535;Troca de óleo;Pedro Henrique;Cartão de crédito;Concluído;32,32;15,96;48,28;80,0;31,72;MOTO227
+ATD0124;20251016;CLI003;SIM1981;Troca de óleo;André Costa;Cartão de crédito;Concluído;39,35;30,14;69,49;96,0;26,51;MOTO228
+ATD0071;20251023;CLI006;SIM3165;Troca de óleo;Rafael Souza;Transferência;Concluído;33,11;20,34;53,45;88,0;34,55;MOTO229
+ATD0064;20251029;CLI004;SIM8486;Embreagem;Pedro Henrique;Pix;Concluído;106,54;43,49;150,03;220,0;69,97;MOTO230
+ATD0065;20251101;CLI028;SIM9742;Embreagem;Rafael Souza;Dinheiro;Concluído;75,8;56,82;132,62;180,0;47,38;MOTO231
+ATD0099;20251103;CLI010;SIM7421;Embreagem;Leandro Alves;Cartão de crédito;Concluído;113,42;54,4;167,82;240,0;72,18;MOTO232
+ATD0091;20251115;CLI019;SIM7626;Freios;Rafael Souza;Dinheiro;Concluído;47,97;35,77;83,74;126,0;42,26;MOTO233
+ATD0005;20251117;CLI030;SIM4598;Revisão geral;Marcos Silva;Cartão de débito;Concluído;88,3;45,89;134,19;225,0;90,81;MOTO234
+ATD0184;20251120;CLI010;SIM3999;Freios;Pedro Henrique;Cartão de débito;Concluído;61,91;36,77;98,68;140,0;41,32;MOTO235
+ATD0019;20251122;CLI014;SIM9565;Suspensão;Rafael Souza;Cartão de débito;Concluído;87,71;73,72;161,43;242,0;80,57;MOTO236
+ATD0135;20251123;CLI025;SIM4396;Freios;Rafael Souza;Dinheiro;Concluído;56,82;28,97;85,79;140,0;54,21;MOTO237
+ATD0008;20251127;CLI022;SIM9797;Troca de pneu;Rafael Souza;Cartão de débito;Concluído;39,1;28,45;67,55;108,0;40,45;MOTO238
+ATD0196;20251127;CLI013;SIM2678;Troca de pneu;Rafael Souza;Pix;Concluído;42,88;31,79;74,67;108,0;33,33;MOTO239
+ATD0238;20251130;CLI028;SIM9514;Troca de pneu;Marcos Silva;Dinheiro;Concluído;49,51;25,93;75,44;120,0;44,56;MOTO240
